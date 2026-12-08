@@ -315,7 +315,7 @@
           </details>
           <details>
             <summary>¿Cómo me doy de baja?</summary>
-            <div class="faq__body"><p>Puedes borrar tus alertas desde el propio bot con <code>/borrar</code>, o detener o bloquear el bot en Telegram. Si además quieres que borremos todos tus datos, envía el comando <code>/borrardatos</code><span data-if="EMAIL_CONTACTO" hidden> o escríbenos a <a data-link="email" href="#"><span data-config="EMAIL_CONTACTO"></span></a></span>.</p></div>
+            <div class="faq__body"><p>Puedes borrar tus alertas desde el propio bot con <code>/borrar</code>, o detener o bloquear el bot en Telegram. Si además quieres que borremos todos tus datos, envía el comando <code>/borrardatos</code><span data-if="EMAIL_CONTACTO"> o escríbenos a <a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a></span>.</p></div>
           </details>
           <details>
             <summary>¿Qué datos guardáis?</summary>
@@ -360,8 +360,7 @@
           <li><a href="calculadora-plazos.html">Calculadora de plazos</a></li>
           <li><a href="guia-titulacion.html">Guía de titulación</a></li>
           <li data-if="CANAL_USERNAME"><a data-link="canal" href="https://t.me/oposicionesesp">Canal de Telegram</a></li>
-          <li data-if="EMAIL_CONTACTO" hidden><a data-link="email" href="#">Contacto</a></li>
-          <li data-unless="EMAIL_CONTACTO">Contacto: próximamente</li>
+          <li data-if="EMAIL_CONTACTO">Contacto: <a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a></li>
         </ul>
       </div>
       <p class="footer__bottom">© <span data-year>2026</span> OposicionesESP · Datos obtenidos de los datos abiertos del BOE.</p>

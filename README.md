@@ -39,7 +39,7 @@ Abre **`config.js`** y cambia los valores:
 ```js
 BOT_USERNAME: "OposicionesESPbot",      // sin @  → https://t.me/OposicionesESPbot
 CANAL_USERNAME: "oposicionesesp",       // sin @; vacío = canal oculto
-EMAIL_CONTACTO: "",                     // vacío = el contacto aparece como «próximamente»
+EMAIL_CONTACTO: "oposicionesesp0@gmail.com", // vacío = el contacto se oculta
 NOMBRE_RESPONSABLE: "Ricardo Villaitodo",
 NIF_RESPONSABLE: "",                    // vacío = no se muestra esa línea
 DOMICILIO_RESPONSABLE: ""               // vacío = no se muestra esa línea

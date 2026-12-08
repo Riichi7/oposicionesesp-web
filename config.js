@@ -27,7 +27,7 @@ window.OPOSICIONES_CONFIG = {
 
   // Correo de contacto (privacidad, aviso legal, bajas...)
   // Vacío = «próximamente».
-  EMAIL_CONTACTO: "",
+  EMAIL_CONTACTO: "oposicionesesp0@gmail.com",
 
   // Titular / responsable que aparece en privacidad y aviso legal
   NOMBRE_RESPONSABLE: "Ricardo Villaitodo",

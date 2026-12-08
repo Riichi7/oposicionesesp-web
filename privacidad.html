@@ -59,7 +59,7 @@
           <li><a href="guia-titulacion.html">Guía de titulación</a></li>
         </ul>
       </nav>
-      <a class="btn btn--primary header-cta" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">Abrir<span class="hide-xs">&nbsp;en Telegram</span><span class="sr-only show-xs"> el bot en Telegram</span></a>
+      <a class="btn btn--primary header-cta" data-link="bot" href="https://t.me/OposicionesESPbot?start=web" aria-label="Abrir el bot en Telegram">Abrir<span class="hide-xs">&nbsp;en Telegram</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         <span class="nav-toggle__txt">Menú</span>
@@ -70,7 +70,7 @@
   <main id="contenido" class="legal">
     <div class="container">
       <h1>Política de privacidad</h1>
-      <p class="updated">Última actualización: 22 de noviembre de 2026</p>
+      <p class="updated">Última actualización: 8 de diciembre de 2026</p>
 
       <div class="box">
         <p><strong>En resumen:</strong> solo guardamos tu identificador de chat de Telegram, las alertas que configuras y los avisos que te hemos enviado, con sus fechas. No te pedimos nombre, teléfono ni correo. No vendemos ni cedemos tus datos. Puedes borrarlo todo cuando quieras con <code>/borrardatos</code>. La web solo usa estadísticas anónimas, sin cookies.</p>
@@ -81,7 +81,7 @@
         <li><strong>Responsable:</strong> <span data-config="NOMBRE_RESPONSABLE">Ricardo Villaitodo</span></li>
         <li data-if="NIF_RESPONSABLE" hidden><strong>NIF:</strong> <span data-config="NIF_RESPONSABLE"></span></li>
         <li data-if="DOMICILIO_RESPONSABLE" hidden><strong>Domicilio:</strong> <span data-config="DOMICILIO_RESPONSABLE"></span></li>
-        <li><strong>Correo de contacto:</strong> <a data-if="EMAIL_CONTACTO" hidden data-link="email" href="#"><span data-config="EMAIL_CONTACTO"></span></a><span data-unless="EMAIL_CONTACTO">próximamente</span></li>
+        <li><strong>Correo de contacto:</strong> <a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a></li>
       </ul>
 
       <h2>2. Qué datos tratamos</h2>
@@ -106,17 +106,30 @@
       <h2>5. Cuánto tiempo los conservamos</h2>
       <ul>
         <li>Mientras tengas alertas activas y uses el bot.</li>
-        <li>Si usas <code>/borrardatos</code>, se eliminan en el momento.<span data-if="EMAIL_CONTACTO" hidden> Si nos lo pides por correo, los eliminamos como máximo en 30 días.</span></li>
+        <li>Si usas <code>/borrardatos</code>, se eliminan en el momento.<span data-if="EMAIL_CONTACTO"> Si nos lo pides por correo, los eliminamos como máximo en 30 días.</span></li>
         <li>Si bloqueas el bot, tus datos se eliminan automáticamente la próxima vez que el bot intente enviarte un mensaje y Telegram indique que no se puede entregar. Si quieres que se borren ya, usa <code>/borrardatos</code> antes de bloquearlo.</li>
         <li>El registro de avisos enviados se conserva mientras exista tu usuario y se borra junto con él.</li>
       </ul>
 
-      <h2>6. A quién se comunican</h2>
-      <p><strong>No cedemos tus datos a terceros</strong>, salvo obligación legal. El servicio funciona a través de <strong>Telegram</strong>, que actúa como plataforma de mensajería: los mensajes entre tú y el bot pasan por sus servidores y se rigen también por la <a href="https://telegram.org/privacy" rel="noopener">política de privacidad de Telegram</a>.</p>
-      <p>Los datos se alojan en servidores del proveedor de infraestructura del bot, que solo los trata por cuenta del responsable y siguiendo sus instrucciones.</p>
-      <p>Las estadísticas de visitas de la web las procesa GoatCounter (ver <a href="#estadisticas">estadísticas de visitas</a>) por cuenta del responsable.</p>
+      <h2>6. A quién se comunican: proveedores y alojamiento</h2>
+      <p><strong>No vendemos ni cedemos tus datos a terceros</strong>, salvo obligación legal. Para que el servicio funcione usamos estos proveedores:</p>
+      <ul>
+        <li><strong>Telegram</strong> (Telegram Messenger Inc.): es la plataforma de mensajería por la que funciona el bot. Los mensajes entre tú y el bot pasan por sus servidores. Telegram decide por su cuenta cómo trata los datos de su aplicación, según su <a href="https://telegram.org/privacy" rel="noopener">política de privacidad</a>; según esa política, si te registraste en Telegram desde la UE, tus datos se guardan en centros de datos de los Países Bajos.</li>
+        <li><strong>Google Cloud</strong> (Google LLC): aloja el servidor del bot y su base de datos, es decir, tu identificador de chat, tus alertas y el historial de avisos. El servidor está en un centro de datos de <strong>Estados Unidos</strong> (región <code>us-central1</code>). Google trata estos datos solo por cuenta del responsable y siguiendo sus instrucciones, según su <a href="https://cloud.google.com/terms/data-processing-addendum" rel="noopener">acuerdo de tratamiento de datos de Google Cloud</a>.</li>
+        <li><strong>GitHub Pages</strong> (GitHub, Inc.): aloja esta web. Al visitarla, GitHub registra datos técnicos de la visita, como tu <strong>dirección IP</strong>, por motivos de seguridad, según su <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaración de privacidad</a>. La web no envía a GitHub ningún dato del bot.</li>
+        <li><strong>GoatCounter</strong>: estadísticas de visitas de la web, <strong>sin cookies</strong> (ver <a href="#estadisticas">estadísticas de visitas</a>). Lo gestiona un responsable con sede en Irlanda y guarda los datos en servidores de Finlandia y Alemania, según su <a href="https://www.goatcounter.com/help/privacy" rel="noopener">política de privacidad</a>. No guarda tu dirección IP.</li>
+      </ul>
 
-      <h2>7. Tus derechos</h2>
+      <h2>7. Transferencias internacionales</h2>
+      <p>Algunos de estos proveedores están en <strong>Estados Unidos</strong>, fuera de la Unión Europea, así que tus datos pueden salir de la UE. Esto solo está permitido si el proveedor ofrece garantías de que tus datos se protegerán igual que en Europa:</p>
+      <ul>
+        <li><strong>Google Cloud</strong> (datos del bot, guardados en EE. UU.): Google incluye en su acuerdo de tratamiento de datos las <strong>cláusulas contractuales tipo</strong> aprobadas por la Comisión Europea, que son un contrato estándar en el que el proveedor se compromete a proteger los datos con las mismas reglas que en la UE. <!-- REVISAR: confirmar si Google Cloud se acoge además al Marco de Privacidad de Datos UE-EE. UU. (página «Alternative Transfer Solution» de Google Cloud y lista de dataprivacyframework.gov) --></li>
+        <li><strong>GitHub</strong> (datos técnicos de las visitas a la web): GitHub declara estar adherido al <strong>Marco de Privacidad de Datos UE-EE. UU.</strong>, un acuerdo por el que la Comisión Europea reconoce que las empresas estadounidenses adheridas protegen los datos de forma adecuada, y usa también las <strong>cláusulas contractuales tipo</strong> de la Comisión Europea. <!-- REVISAR: comprobar que GitHub, Inc. figura como activa en la lista de dataprivacyframework.gov --></li>
+        <li><strong>Telegram</strong>: es una empresa de fuera de la UE que decide por su cuenta cómo trata los datos de su aplicación. Su política indica que usa <strong>cláusulas contractuales tipo</strong> aprobadas por la Comisión Europea cuando comparte datos con otras empresas de su grupo fuera de la UE.</li>
+        <li><strong>GoatCounter</strong>: gestiona y guarda los datos dentro de la UE, así que no hay transferencia internacional.</li>
+      </ul>
+
+      <h2>8. Tus derechos</h2>
       <p>Puedes ejercer en cualquier momento tus derechos de:</p>
       <ul>
         <li><strong>Acceso</strong>: saber qué datos tuyos tenemos.</li>
@@ -126,18 +139,18 @@
         <li><strong>Portabilidad</strong>: recibirlos en un formato estructurado.</li>
         <li><strong>Retirar el consentimiento</strong> sin que afecte a lo tratado antes.</li>
       </ul>
+      <p>Para borrar todos tus datos (derecho de supresión) basta con enviar <code>/borrardatos</code> al bot. Para este o cualquier otro derecho también puedes escribirnos a <a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a>.</p>
 
-      <h2>8. Cómo borrar tus datos</h2>
+      <h2>9. Cómo borrar tus datos</h2>
       <div class="box">
         <p><strong>Opción rápida:</strong> escribe <code>/borrardatos</code> en el bot. Se eliminarán tu identificador de chat, todas tus alertas y el historial de avisos.</p>
-        <p style="margin:0" data-unless="EMAIL_CONTACTO"><strong>Por correo:</strong> próximamente.</p>
-        <p style="margin:0" data-if="EMAIL_CONTACTO" hidden><strong>Por correo:</strong> escribe a <a data-link="email" href="#"><span data-config="EMAIL_CONTACTO"></span></a> indicando tu alias de Telegram o enviándonos el número que te devuelve el comando <code>/miid</code>, para poder identificar tu chat. Te responderemos en un plazo máximo de un mes.</p>
+        <p style="margin:0" data-if="EMAIL_CONTACTO"><strong>Por correo:</strong> escribe a <a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a> indicando tu alias de Telegram o enviándonos el número que te devuelve el comando <code>/miid</code>, para poder identificar tu chat. Te responderemos en un plazo máximo de un mes.</p>
       </div>
 
-      <h2>9. Reclamaciones</h2>
+      <h2>10. Reclamaciones</h2>
       <p>Si consideras que no hemos tratado bien tus datos, puedes presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong> en <a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>. Te agradeceremos que antes nos escribas para intentar solucionarlo.</p>
 
-      <h2>10. Cambios en esta política</h2>
+      <h2>11. Cambios en esta política</h2>
       <p>Si cambiamos algo importante, lo indicaremos en esta página y, si afecta a cómo usamos tus datos, te avisaremos a través del bot.</p>
     </div>
   </main>
@@ -156,8 +169,7 @@
         <li><a href="calculadora-plazos.html">Calculadora de plazos</a></li>
         <li><a href="guia-titulacion.html">Guía de titulación</a></li>
         <li data-if="CANAL_USERNAME"><a data-link="canal" href="https://t.me/oposicionesesp">Canal de Telegram</a></li>
-        <li data-if="EMAIL_CONTACTO" hidden><a data-link="email" href="#">Contacto</a></li>
-        <li data-unless="EMAIL_CONTACTO">Contacto: próximamente</li>
+        <li data-if="EMAIL_CONTACTO">Contacto: <a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a></li>
       </ul>
       <p class="footer__bottom">© <span data-year>2026</span> OposicionesESP</p>
     </div>
