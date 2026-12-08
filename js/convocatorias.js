@@ -18,7 +18,19 @@
   function normalizar(t) {
     return (t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   }
-  var textos = items.map(function (li) { return normalizar(li.textContent); });
+  // Con varias plazas, el título empieza por la de la categoría filtrada: el enlace
+  // lleva data-titulo-<categoría> (solo si cambia) y el título normal se guarda aquí.
+  var enlaces = items.map(function (li) { return li.querySelector(".conv-item__titulo a"); });
+  var originales = enlaces.map(function (a) { return a ? a.textContent : ""; });
+  var textos = items.map(function (li, i) {
+    var extra = "";
+    if (enlaces[i]) {
+      Array.prototype.forEach.call(enlaces[i].attributes, function (at) {
+        if (at.name.indexOf("data-titulo-") === 0) extra += " " + at.value;
+      });
+    }
+    return normalizar(li.textContent + extra);
+  });
 
   var params = new URLSearchParams(location.search);
   var actual = (params.get("categoria") || "").replace(/[^a-z0-9-]/g, "");
@@ -41,6 +53,12 @@
                (!soloAbiertas.checked || li.getAttribute("data-plazo") === "abierto") &&
                palabras.every(function (p) { return textos[i].indexOf(p) !== -1; });
       li.hidden = !ok;
+      var a = enlaces[i];
+      if (a) {
+        var alt = actual ? a.getAttribute("data-titulo-" + actual) : null;
+        var titulo = alt || originales[i];
+        if (a.textContent !== titulo) a.textContent = titulo;
+      }
       if (ok) visibles++;
     });
     chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c.getAttribute("data-filtro") === actual)); });
