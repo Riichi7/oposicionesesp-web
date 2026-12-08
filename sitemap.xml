@@ -1172,7 +1172,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/diplomado-universitario-enfermeria-due-inspector-alcobendas-boe-a-2026-25140.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1616,7 +1616,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/personal-tecnico-superior-economia-sant-vicenc-dels-horts-boe-a-2026-24760.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1730,19 +1730,19 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/cuerpo-maestros-arsenales-armada-estatal-boe-a-2026-24733.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24732.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24731.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2210,13 +2210,13 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/coordinador-cooperacion-espanola-senegal-estatal-boe-a-2026-24134.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/coordinador-cooperacion-espanola-panama-estatal-boe-a-2026-24133.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2312,7 +2312,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/agente-empleo-desarrollo-local-solana-barros-boe-a-2026-24076.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2372,7 +2372,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-medio-recaudacion-lleida-boe-a-2026-24066.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2396,7 +2396,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/personal-laboral-fijo-ingeniero-tecnico-industrial-estatal-boe-a-2026-24024.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2858,7 +2858,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/personal-laboral-fijo-fuera-convenio-con-categoria-estatal-boe-a-2026-23691.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3983,5 +3983,101 @@
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/administracion-general/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/biblioteca-archivo-cultura/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/bomberos/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/diplomacia/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/educacion/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/fuerzas-armadas/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/hacienda-aduanas/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/ingenieria-arquitectura/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/investigacion/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/medio-ambiente/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/oficios-mantenimiento/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/policia-local/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/sanidad/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/seguridad-social-sepe/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/servicios-sociales/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/tic/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

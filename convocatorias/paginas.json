@@ -759,7 +759,7 @@
   },
   "BOE-A-2026-25140": {
    "slug": "diplomado-universitario-enfermeria-due-inspector-alcobendas-boe-a-2026-25140",
-   "lastmod": "2026-11-30"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-25139": {
    "slug": "tecnico-medio-promocion-social-donostia-san-sebastian-boe-a-2026-25139",
@@ -1055,7 +1055,7 @@
   },
   "BOE-A-2026-24760": {
    "slug": "personal-tecnico-superior-economia-sant-vicenc-dels-horts-boe-a-2026-24760",
-   "lastmod": "2026-11-30"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-24759": {
    "slug": "jefe-negociado-recursos-humanos-navalcarnero-boe-a-2026-24759",
@@ -1131,15 +1131,15 @@
   },
   "BOE-A-2026-24733": {
    "slug": "cuerpo-maestros-arsenales-armada-estatal-boe-a-2026-24733",
-   "lastmod": "2026-11-25"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-24732": {
    "slug": "cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24732",
-   "lastmod": "2026-11-25"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-24731": {
    "slug": "cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24731",
-   "lastmod": "2026-11-25"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-24364": {
    "slug": "profesor-titular-universidad-universidad-publica-navarra-boe-a-2026-24364",
@@ -1451,11 +1451,11 @@
   },
   "BOE-A-2026-24134": {
    "slug": "coordinador-cooperacion-espanola-senegal-estatal-boe-a-2026-24134",
-   "lastmod": "2026-11-24"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-24133": {
    "slug": "coordinador-cooperacion-espanola-panama-estatal-boe-a-2026-24133",
-   "lastmod": "2026-11-24"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-24093": {
    "slug": "escala-basica-laboratorios-ciencias-universidad-alicante-boe-a-2026-24093",
@@ -1519,7 +1519,7 @@
   },
   "BOE-A-2026-24076": {
    "slug": "agente-empleo-desarrollo-local-solana-barros-boe-a-2026-24076",
-   "lastmod": "2026-11-24"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-24075": {
    "slug": "tecnico-administracion-general-albacete-boe-a-2026-24075",
@@ -1559,7 +1559,7 @@
   },
   "BOE-A-2026-24066": {
    "slug": "tecnico-medio-recaudacion-lleida-boe-a-2026-24066",
-   "lastmod": "2026-11-30"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-24065": {
    "slug": "encargado-unidad-gestion-ingresos-personal-palencia-boe-a-2026-24065",
@@ -1575,7 +1575,7 @@
   },
   "BOE-A-2026-24024": {
    "slug": "personal-laboral-fijo-ingeniero-tecnico-industrial-estatal-boe-a-2026-24024",
-   "lastmod": "2026-11-30"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-23958": {
    "slug": "subgrupo-a2-universidad-zaragoza-boe-a-2026-23958",
@@ -1883,7 +1883,7 @@
   },
   "BOE-A-2026-23691": {
    "slug": "personal-laboral-fijo-fuera-convenio-con-categoria-estatal-boe-a-2026-23691",
-   "lastmod": "2026-11-30"
+   "lastmod": "2026-12-08"
   },
   "BOE-A-2026-23651": {
    "slug": "subgrupo-c2-universidad-granada-boe-a-2026-23651",
@@ -2634,5 +2634,23 @@
    "lastmod": "2026-12-08"
   }
  },
- "inicio_lastmod": "2026-12-08"
+ "inicio_lastmod": "2026-12-08",
+ "categorias": {
+  "tic": "2026-12-08",
+  "administracion-general": "2026-12-08",
+  "hacienda-aduanas": "2026-12-08",
+  "seguridad-social-sepe": "2026-12-08",
+  "policia-local": "2026-12-08",
+  "fuerzas-armadas": "2026-12-08",
+  "bomberos": "2026-12-08",
+  "sanidad": "2026-12-08",
+  "educacion": "2026-12-08",
+  "investigacion": "2026-12-08",
+  "medio-ambiente": "2026-12-08",
+  "ingenieria-arquitectura": "2026-12-08",
+  "servicios-sociales": "2026-12-08",
+  "biblioteca-archivo-cultura": "2026-12-08",
+  "oficios-mantenimiento": "2026-12-08",
+  "diplomacia": "2026-12-08"
+ }
 }
