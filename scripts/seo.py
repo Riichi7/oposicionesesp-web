@@ -27,7 +27,7 @@ PAGINAS = {
         "og_titulo": "OposicionesESP · Que no se te escape ninguna oposición",
         "og_descripcion": "Bot de Telegram gratuito que te avisa de las oposiciones nuevas del BOE "
                           "según tu categoría, provincia y titulación.",
-        "prioridad": "1.0", "frecuencia": "monthly", "lastmod": "2026-11-22",
+        "prioridad": "1.0", "frecuencia": "monthly", "lastmod": "2026-12-08",
         "jsonld": {
             "@context": "https://schema.org", "@type": "WebSite", "name": "OposicionesESP",
             "url": "{BASE}/", "inLanguage": "es-ES",
@@ -76,7 +76,7 @@ PAGINAS = {
         "titulo": "Aviso legal · OposicionesESP",
         "descripcion": "Titular, condiciones de uso y limitación de responsabilidad del bot de "
                        "Telegram OposicionesESP.",
-        "prioridad": "0.3", "frecuencia": "yearly", "lastmod": "2026-11-22",
+        "prioridad": "0.3", "frecuencia": "yearly", "lastmod": "2026-12-08",
     },
     "404.html": {
         "ruta": "404.html",
@@ -88,7 +88,7 @@ PAGINAS = {
 }
 
 OG_IMAGEN = "img/og-image.png"
-OG_IMAGEN_ALT = "OposicionesESP: logo de una campana dorada y el lema «Que no se te escape ninguna oposición»"
+OG_IMAGEN_ALT = "OposicionesESP: «Las oposiciones del BOE que encajan contigo, cada mañana en Telegram»"
 
 INICIO = "<!-- SEO:inicio (generado por scripts/seo.py; no editar a mano) -->"
 FIN = "<!-- SEO:fin -->"

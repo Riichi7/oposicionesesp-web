@@ -24,282 +24,127 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="OposicionesESP: logo de una campana dorada y el lema «Que no se te escape ninguna oposición»">
+  <meta property="og:image:alt" content="OposicionesESP: «Las oposiciones del BOE que encajan contigo, cada mañana en Telegram»">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="OposicionesESP · Que no se te escape ninguna oposición">
   <meta name="twitter:description" content="Bot de Telegram gratuito que te avisa de las oposiciones nuevas del BOE según tu categoría, provincia y titulación.">
   <meta name="twitter:image" content="https://oposicionesesp.es/img/og-image.png">
-  <meta name="twitter:image:alt" content="OposicionesESP: logo de una campana dorada y el lema «Que no se te escape ninguna oposición»">
+  <meta name="twitter:image:alt" content="OposicionesESP: «Las oposiciones del BOE que encajan contigo, cada mañana en Telegram»">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "OposicionesESP", "url": "https://oposicionesesp.es/", "inLanguage": "es-ES", "description": "Bot de Telegram gratuito con avisos de oposiciones nuevas publicadas en el BOE."}</script>
   <!-- SEO:fin -->
-  <meta name="theme-color" content="#0B2F6B">
+  <meta name="theme-color" content="#FFFFFF">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script src="config.js" defer></script>
+  <script src="js/inicio.js" defer></script>
   <!-- Estadísticas sin cookies (GoatCounter). En local no se cuenta nada. -->
   <script>if(location.protocol==="file:"||/^(localhost|127\.\d+\.\d+\.\d+|\[::1\]|0\.0\.0\.0)$|\.local$/.test(location.hostname))window.goatcounter={no_onload:true,no_events:true};</script>
   <script data-goatcounter="https://oposicionesesp.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
-<body class="has-mobile-cta">
+<body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-  <!-- Iconos SVG reutilizables -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21.5 3.5 2.8 10.7c-.9.3-.9 1.6 0 1.9l4.7 1.6 1.8 5.7c.3.8 1.3 1 1.9.4l2.7-2.6 4.8 3.5c.7.5 1.7.1 1.9-.7l3-15.2c.2-1-.8-1.8-1.8-1.4zM9.6 14.4l9-7.6-7 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6L12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v6M12 7.5v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.3V4.5c0-.6.4-1 1-1h7.8c.3 0 .5.1.7.3l7.6 7.6c.4.4.4 1 0 1.4l-7.8 7.8c-.4.4-1 .4-1.4 0L3.8 13a1 1 0 0 1-.3-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 11v5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3v-5M21.5 9v5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-    <symbol id="i-door" viewBox="0 0 24 24"><path d="M5 20.5h14M7 20.5V4.5c0-.6.4-1 1-1h8c.6 0 1 .4 1 1v16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="12" r="1.1" fill="currentColor"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19.5c.6-3.2 3-5 6-5s5.4 1.8 6 5M16 5a3 3 0 0 1 0 6M17.5 14.6c2 .5 3.2 2.1 3.5 4.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.5 2.5 20h19L12 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4.5M12 17v.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-    <symbol id="i-mega" viewBox="0 0 24 24"><path d="M3.5 10v4c0 .6.4 1 1 1H7l7 4.5V5L7 9.5H4.5c-.6 0-1 .4-1 .5zM17.5 9a4 4 0 0 1 0 6M7 15l1.5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  </svg>
 
   <header class="site-header">
     <div class="container">
-      <a class="logo" href="./" aria-label="OposicionesESP, ir al inicio">
-        <img src="img/logo.svg" alt="" width="36" height="36">
-        <span>Oposiciones<b>ESP</b></span>
-      </a>
+      <a class="logo" href="./" aria-label="OposicionesESP, ir al inicio"><span>OposicionesESP</span></a>
       <nav class="nav" id="menu" aria-label="Principal">
         <ul>
-          <li><a href="#como-funciona">Cómo funciona</a></li>
           <li><a href="/convocatorias/">Convocatorias</a></li>
-          <li><a href="#planes">Planes</a></li>
-          <li><a href="#faq">Preguntas</a></li>
-          <li><a href="calculadora-plazos.html">Calculadora</a></li>
+          <li><a href="calculadora-plazos.html">Calculadora de plazos</a></li>
           <li><a href="guia-titulacion.html">Guía de titulación</a></li>
+          <li class="nav__cta"><a class="btn" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">Abrir en Telegram</a></li>
         </ul>
       </nav>
-      <a class="btn btn--primary header-cta" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">Abrir en Telegram</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         <span class="nav-toggle__txt">Menú</span>
       </button>
     </div>
   </header>
 
-  <main id="contenido">
-    <!-- ===== HERO ===== -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero__grid">
-        <div>
-          <h1 id="hero-title">Que no se te escape ninguna oposición</h1>
-          <p class="hero__lead">Un bot de Telegram gratuito que revisa el BOE por ti y te avisa cada mañana, de lunes a sábado, de las convocatorias nuevas que encajan con tu perfil.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary btn--lg" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">
-              <svg aria-hidden="true"><use href="#i-send"/></svg>
-              Abrir en Telegram
-            </a>
-            <a class="btn btn--outline-light" href="#como-funciona">Cómo funciona</a>
+  <main id="contenido" class="portada">
+    <div class="container">
+      <section class="intro" aria-labelledby="intro-titulo">
+        <div class="intro__texto">
+          <p class="actualizado" id="actualizado">Actualizado cada mañana con el BOE</p>
+          <h1 id="intro-titulo">Las oposiciones del BOE que encajan contigo, cada mañana en Telegram.</h1>
+          <p class="intro__lead">Indica categoría, provincia y titulación. Te avisamos solo de las plazas a las que puedes presentarte, con el plazo ya calculado.</p>
+          <div class="intro__acciones">
+            <a class="btn btn--primary btn--lg" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">Crear mi aviso gratis</a>
+            <a class="btn btn--secondary btn--lg" href="/convocatorias/?abiertas=1">Ver convocatorias abiertas</a>
           </div>
-          <p class="hero__note">
-            <svg aria-hidden="true"><use href="#i-check"/></svg>
-            Gratis, sin registro y sin pedirte nombre, teléfono ni correo.
-          </p>
         </div>
 
-        <div class="hero__art" aria-hidden="true">
-          <div class="mock-alert">
-            <div class="mock-alert__top">
-              <img src="img/logo.svg" alt="" width="40" height="40">
-              <div><strong>OposicionesESP</strong><small>Aviso de las 9:00</small></div>
-            </div>
-            <p class="mock-alert__title">Técnico/a Superior de Sistemas Informáticos</p>
-            <dl>
-              <dt>Categoría</dt><dd>TIC/Informática</dd>
-              <dt>Provincia</dt><dd>Madrid</dd>
-              <dt>Plazas</dt><dd>2 · libre</dd>
-              <dt>Plazo</dt><dd>20 días hábiles</dd>
+        <figure class="aviso" aria-labelledby="aviso-pie">
+          <figcaption class="aviso__pie" id="aviso-pie">Así llega tu aviso</figcaption>
+          <div class="aviso__msg">
+            <p>Buenos días. Hay <strong>1 convocatoria nueva</strong> para tu aviso «TIC · Madrid».</p>
+          </div>
+          <div class="aviso__msg">
+            <p class="aviso__plaza">Informático/a (C1) · 1 plaza</p>
+            <dl class="aviso__datos">
+              <div><dt>Acceso</dt><dd>Libre</dd></div>
+              <div class="aviso__dato--extra"><dt>Titulación</dt><dd>Bachiller o FP Medio</dd></div>
+              <div><dt>Plazo hasta</dt><dd class="mono">28/12/2026</dd></div>
+              <div class="aviso__dato--extra"><dt>Fuente</dt><dd>BOE</dd></div>
             </dl>
-            <p class="mock-alert__link">Ver en el BOE »</p>
+            <div class="aviso__botones" aria-hidden="true"><span>Ver en el BOE</span><span>PDF</span></div>
           </div>
-        </div>
-      </div>
-    </section>
+        </figure>
+      </section>
 
-    <!-- ===== ÚLTIMAS CONVOCATORIAS ===== -->
-    <section class="section" id="convocatorias" aria-labelledby="convocatorias-title">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">Recién publicadas</span>
-          <h2 id="convocatorias-title">Últimas convocatorias</h2>
-          <p>Las oposiciones más recientes del BOE. Se actualiza cada mañana.</p>
-        </div>
+      <section class="hoy" id="convocatorias" aria-labelledby="hoy-titulo">
+        <h2 id="hoy-titulo">Hoy en el BOE</h2>
+        <p class="hoy__todas"><a href="/convocatorias/?abiertas=1" id="ver-abiertas">Ver todas las convocatorias abiertas</a></p>
         <!-- CONVOCATORIAS:inicio (lo genera el bot: web.py; no editar a mano) -->
-        <ul class="conv-grid">
-          <li class="conv-card"><h3><a href="/convocatorias/auxiliar-administrativo-3-mas-estatal-boe-a-2026-24839.html">Auxiliar y 4 más</a></h3><p class="conv-card__org">Secretaría de Estado de Función Pública (Ministerio para la Transformación Digital y de la Función Pública)</p><p class="conv-card__plazas">14373 plazas · Toda España</p><p class="conv-card__plazo"><span class="badge badge--ok" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Plazo abierto hasta el 28/12/2026</span></p></li>
-          <li class="conv-card"><h3><a href="/convocatorias/categorias-tecnico-superior-tecnico-medio-sanitario-estatal-boe-a-2026-25213.html">Técnico/a Superior y 2 más</a></h3><p class="conv-card__org">Subsecretaría (Ministerio de Defensa)</p><p class="conv-card__plazas">210 plazas · Toda España</p><p class="conv-card__plazo"><span class="badge badge--ok" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Plazo abierto hasta el 31/12/2026</span></p></li>
-          <li class="conv-card"><h3><a href="/convocatorias/cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24731.html">Cuerpo de Ingenieros Técnicos de Arsenales de la Armada</a></h3><p class="conv-card__org">Subsecretaría (Ministerio de Defensa)</p><p class="conv-card__plazas">79 plazas · Toda España</p><p class="conv-card__plazo"><span class="badge badge--ok" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Plazo abierto hasta el 24/12/2026</span></p></li>
-          <li class="conv-card"><h3><a href="/convocatorias/agente-movilidad-urbana-celador-colegio-1-mas-castello-plana-boe-a-2026-25791.html">Agente de movilidad urbana y 2 más</a></h3><p class="conv-card__org">Ayuntamiento de Castelló de la Plana (Castellón/Castelló)</p><p class="conv-card__plazas">52 plazas · Castellón</p><p class="conv-card__plazo"><span class="badge badge--ok" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Plazo abierto hasta el 22/12/2026</span></p></li>
-          <li class="conv-card"><h3><a href="/convocatorias/escala-titulados-escuelas-tecnicas-grado-medio-estatal-boe-a-2026-25504.html">Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos del Ministerio de Transportes, Movilidad y Agenda Urbana, especialidad Seguridad e Interoperabilidad Ferroviaria</a></h3><p class="conv-card__org">Subsecretaría (Ministerio de Transportes y Movilidad Sostenible)</p><p class="conv-card__plazas">22 plazas · Toda España</p><p class="conv-card__plazo"><span class="badge badge--ok" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Plazo abierto hasta el 07/01/2027</span></p></li>
-          <li class="conv-card"><h3><a href="/convocatorias/profesor-titular-universidad-universidad-cantabria-boe-a-2026-24974.html">Profesor/a Titular de Universidad · Organización De Empresas y 21 más</a></h3><p class="conv-card__org">Universidad de Cantabria</p><p class="conv-card__plazas">22 plazas · Cantabria</p><p class="conv-card__plazo"><span class="badge badge--ok" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Plazo abierto hasta el 17/12/2026</span></p></li>
+        <div class="tabs" role="tablist" aria-label="Filtrar por categoría" hidden><button type="button" class="tab" role="tab" aria-selected="true" aria-controls="hoy-panel" data-filtro="">Todas</button><button type="button" class="tab" role="tab" aria-selected="false" aria-controls="hoy-panel" data-filtro="tic-informatica" tabindex="-1">TIC/Informática</button><button type="button" class="tab" role="tab" aria-selected="false" aria-controls="hoy-panel" data-filtro="policia-local" tabindex="-1">Policía Local</button><button type="button" class="tab" role="tab" aria-selected="false" aria-controls="hoy-panel" data-filtro="fuerzas-armadas" tabindex="-1">Fuerzas Armadas</button><button type="button" class="tab" role="tab" aria-selected="false" aria-controls="hoy-panel" data-filtro="sanidad" tabindex="-1">Sanidad</button><button type="button" class="tab" role="tab" aria-selected="false" aria-controls="hoy-panel" data-filtro="educacion" tabindex="-1">Educación</button></div>
+        <div class="hoy__panel" id="hoy-panel" role="tabpanel" aria-label="Convocatorias destacadas">
+        <ul class="filas">
+          <li class="fila" data-cat="tic-informatica administracion-general"><a class="fila__enlace" href="/convocatorias/auxiliar-administrativo-3-mas-estatal-boe-a-2026-24839.html"><span class="fila__texto"><span class="fila__titulo">Auxiliar y 4 más</span><span class="fila__meta">TIC/Informática · Toda España</span></span><span class="fila__cifra">14373 plazas</span><span class="fila__estado"><span class="etiqueta etiqueta--abierto" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Abierto hasta 28/12</span></span></a></li>
+          <li class="fila" data-cat="sanidad"><a class="fila__enlace" href="/convocatorias/categorias-tecnico-superior-tecnico-medio-sanitario-estatal-boe-a-2026-25213.html"><span class="fila__texto"><span class="fila__titulo">Técnico/a Superior y 2 más</span><span class="fila__meta">Sanidad · Toda España</span></span><span class="fila__cifra">210 plazas</span><span class="fila__estado"><span class="etiqueta etiqueta--abierto" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Abierto hasta 31/12</span></span></a></li>
+          <li class="fila" data-cat="fuerzas-armadas ingenieria-arquitectura"><a class="fila__enlace" href="/convocatorias/cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24731.html"><span class="fila__texto"><span class="fila__titulo">Cuerpo de Ingenieros Técnicos de Arsenales de la Armada</span><span class="fila__meta">Fuerzas Armadas · Toda España</span></span><span class="fila__cifra">79 plazas</span><span class="fila__estado"><span class="etiqueta etiqueta--abierto" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Abierto hasta 24/12</span></span></a></li>
+          <li class="fila" data-cat="policia-local bomberos-proteccion-civil sanidad"><a class="fila__enlace" href="/convocatorias/agente-movilidad-urbana-celador-colegio-1-mas-castello-plana-boe-a-2026-25791.html"><span class="fila__texto"><span class="fila__titulo">Agente de movilidad urbana y 2 más</span><span class="fila__meta">Policía Local · Castellón</span></span><span class="fila__cifra">52 plazas</span><span class="fila__estado"><span class="etiqueta etiqueta--abierto" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Abierto hasta 22/12</span></span></a></li>
+          <li class="fila" data-cat="otras"><a class="fila__enlace" href="/convocatorias/escala-titulados-escuelas-tecnicas-grado-medio-estatal-boe-a-2026-25504.html"><span class="fila__texto"><span class="fila__titulo">Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos del Ministerio de Transportes, Movilidad y Agenda Urbana, especialidad Seguridad e Interoperabilidad Ferroviaria</span><span class="fila__meta">Otras · Toda España</span></span><span class="fila__cifra">22 plazas</span><span class="fila__estado"><span class="etiqueta etiqueta--abierto" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Abierto hasta 07/01</span></span></a></li>
+          <li class="fila" data-cat="educacion"><a class="fila__enlace" href="/convocatorias/profesor-titular-universidad-universidad-cantabria-boe-a-2026-24974.html"><span class="fila__texto"><span class="fila__titulo">Profesor/a Titular de Universidad · Organización De Empresas y 21 más</span><span class="fila__meta">Educación · Cantabria</span></span><span class="fila__cifra">22 plazas</span><span class="fila__estado"><span class="etiqueta etiqueta--abierto" title="Fecha orientativa: calculada con los días hábiles nacionales y autonómicos. Confírmala en las bases.">Abierto hasta 17/12</span></span></a></li>
         </ul>
-        <p class="conv-actualizado">Actualizado con el BOE del 08/12/2026. Fechas de fin de plazo orientativas.</p>
+        </div>
+        <p class="conv-actualizado" data-fecha="2026-12-08" data-abiertas="255">Actualizado con el BOE del 08/12/2026. Fechas de fin de plazo orientativas.</p>
         <!-- CONVOCATORIAS:fin -->
-        <p class="section__cta"><a class="btn btn--outline btn--lg" href="/convocatorias/">Ver todas las convocatorias</a></p>
-      </div>
-    </section>
+      </section>
 
-    <!-- ===== CÓMO FUNCIONA ===== -->
-    <section class="section section--alt" id="como-funciona" aria-labelledby="como-title">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">Cómo funciona</span>
-          <h2 id="como-title">Tres pasos y listo</h2>
-          <p>Lo configuras en un minuto y te olvidas: los avisos llegan solos.</p>
+      <section class="ventajas" aria-labelledby="ventajas-titulo">
+        <h2 class="sr-only" id="ventajas-titulo">Por qué OposicionesESP</h2>
+        <div>
+          <h3>Gratis</h3>
+          <p>Hasta 3 avisos a la vez, sin pagar nada.</p>
         </div>
-        <ol class="steps">
-          <li class="step">
-            <span class="step__num" aria-hidden="true">1</span>
-            <h3>Abre el bot</h3>
-            <p>Pulsa «Abrir en Telegram» y luego «Iniciar». No hace falta registrarse.</p>
-          </li>
-          <li class="step">
-            <span class="step__num" aria-hidden="true">2</span>
-            <h3>Elige qué te interesa</h3>
-            <p>Escoge categoría (o una palabra clave), provincia y titulación. Puedes tener hasta 3 alertas.</p>
-          </li>
-          <li class="step">
-            <span class="step__num" aria-hidden="true">3</span>
-            <h3>Recibe avisos cada mañana</h3>
-            <p>De lunes a sábado a las 9:00, si el BOE publica algo que encaja contigo, te llega un mensaje con lo importante.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
+        <div>
+          <h3>Sin datos personales</h3>
+          <p>No pedimos nombre, teléfono ni correo. Lo borras todo con <code>/borrardatos</code>.</p>
+        </div>
+        <div>
+          <h3>De lunes a sábado</h3>
+          <p>Con el BOE del día, antes de las 9:30.</p>
+        </div>
+      </section>
 
-    <!-- ===== QUÉ INCLUYE ===== -->
-    <section class="section" id="que-incluye" aria-labelledby="incluye-title">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">Qué incluye</span>
-          <h2 id="incluye-title">Solo lo que te importa, sin ruido</h2>
-          <p>Filtros pensados para quien prepara oposiciones y no quiere leer el BOE entero cada día.</p>
-        </div>
-        <div class="features">
-          <article class="feature">
-            <div class="feature__icon"><svg aria-hidden="true"><use href="#i-tag"/></svg></div>
-            <h3>Filtro por categorías</h3>
-            <p>Elige el sector que te interesa, o busca por palabra clave.</p>
-            <ul class="tags" aria-label="Algunas categorías">
-              <li>TIC/Informática</li><li>Sanidad</li><li>Educación</li><li>Policía Nacional</li><li>Guardia Civil</li><li>Fuerzas Armadas</li><li>Justicia</li><li>Administración General</li>
-            </ul>
-          </article>
-          <article class="feature">
-            <div class="feature__icon"><svg aria-hidden="true"><use href="#i-pin"/></svg></div>
-            <h3>Por provincia</h3>
-            <p>Elige tu provincia y recibirás sus plazas, las estatales y las autonómicas de tu comunidad. O toda España.</p>
-          </article>
-          <article class="feature">
-            <div class="feature__icon"><svg aria-hidden="true"><use href="#i-cap"/></svg></div>
-            <h3>Por titulación</h3>
-            <p>Indica tu titulación más alta (ESO, Bachillerato, FP, Grado, Máster…) y no te llegarán convocatorias que exijan más. Si una no la indica, te llega marcada con ⚠️.</p>
-          </article>
-          <article class="feature">
-            <div class="feature__icon"><svg aria-hidden="true"><use href="#i-door"/></svg></div>
-            <h3>Acceso libre</h3>
-            <p>Por defecto solo te avisa de plazas de acceso libre. Si ya eres empleado público, puedes incluir la promoción interna.</p>
-          </article>
-          <article class="feature">
-            <div class="feature__icon"><svg aria-hidden="true"><use href="#i-clock"/></svg></div>
-            <h3>Plazas y plazo</h3>
-            <p>Cada aviso indica el número de plazas y el plazo de solicitudes cuando la convocatoria los recoge.</p>
-          </article>
-          <article class="feature">
-            <div class="feature__icon"><svg aria-hidden="true"><use href="#i-link"/></svg></div>
-            <h3>Enlace al BOE</h3>
-            <p>Botones al anuncio oficial y a su PDF para que consultes siempre las bases completas.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+      <nav class="tarjetas herramientas" aria-label="Herramientas">
+        <a class="tarjeta-enlace" href="calculadora-plazos.html">
+          <span><span class="tarjeta-enlace__titulo">Calculadora de plazos</span><span class="tarjeta-enlace__texto">Días hábiles, festivos nacionales y autonómicos</span></span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="tarjeta-enlace" href="guia-titulacion.html">
+          <span><span class="tarjeta-enlace__titulo">Guía de titulación</span><span class="tarjeta-enlace__texto">A qué grupos puedes presentarte con tu título</span></span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </nav>
 
-    <!-- ===== CAPTURAS ===== -->
-    <section class="section section--alt" id="capturas" aria-labelledby="capturas-title">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">Así se ve</span>
-          <h2 id="capturas-title">El bot por dentro</h2>
-        </div>
-        <div class="shots">
-          <figure class="shot">
-            <picture>
-              <source srcset="img/captura1.webp" type="image/webp">
-              <img src="img/captura1.png" width="600" height="1200" loading="lazy" decoding="async" alt="Imagen de ejemplo del bot: mensaje de bienvenida con los botones Crear mi primera alerta, Mis alertas y Ayuda">
-            </picture>
-            <figcaption>Bienvenida y primera alerta</figcaption>
-          </figure>
-          <figure class="shot">
-            <picture>
-              <source srcset="img/captura2.webp" type="image/webp">
-              <img src="img/captura2.png" width="600" height="1200" loading="lazy" decoding="async" alt="Imagen de ejemplo del bot: pasos 1/3 categoría, 2/3 provincia y 3/3 titulación, y resumen de la alerta con los botones Guardar alerta y Opciones avanzadas">
-            </picture>
-            <figcaption>Eliges tus filtros con botones</figcaption>
-          </figure>
-          <figure class="shot">
-            <picture>
-              <source srcset="img/captura3.webp" type="image/webp">
-              <img src="img/captura3.png" width="600" height="1200" loading="lazy" decoding="async" alt="Imagen de ejemplo del bot: aviso diario con dos convocatorias, cada una con organismo, categoría, provincia, plazas, titulación, plazo y botones Ver en el BOE y PDF">
-            </picture>
-            <figcaption>El aviso que recibes por la mañana</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== PLANES ===== -->
-    <section class="section" id="planes" aria-labelledby="planes-title">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">Planes</span>
-          <h2 id="planes-title">Empieza gratis</h2>
-          <p>El plan gratuito cubre lo que necesita la mayoría de opositores.</p>
-        </div>
-        <div class="plans">
-          <article class="plan plan--featured" aria-labelledby="plan-gratis">
-            <span class="plan__badge">Disponible</span>
-            <h3 id="plan-gratis">Gratis</h3>
-            <p class="plan__price">0 € <small>para siempre</small></p>
-            <ul>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Hasta 3 alertas a la vez (y 5 alertas nuevas al mes)</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Filtros por categoría, provincia y titulación</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Aviso de lunes a sábado con las novedades del BOE</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Enlace directo al anuncio oficial y su PDF</li>
-            </ul>
-            <a class="btn btn--primary" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">Empezar gratis</a>
-          </article>
-          <article class="plan" aria-labelledby="plan-premium">
-            <span class="plan__badge plan__badge--muted">Próximamente</span>
-            <h3 id="plan-premium">Premium</h3>
-            <p class="plan__price">— <small>precio por definir</small></p>
-            <ul>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Más alertas</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Más boletines (autonómicos y provinciales)</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Todo lo del plan gratuito</li>
-            </ul>
-            <span class="btn" aria-disabled="true">Próximamente</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== FAQ ===== -->
-    <section class="section section--alt" id="faq" aria-labelledby="faq-title">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">Preguntas frecuentes</span>
-          <h2 id="faq-title">Dudas habituales</h2>
-        </div>
+      <section class="faq-seccion" id="faq" aria-labelledby="faq-title">
+        <h2 class="section__titulo" id="faq-title">Preguntas frecuentes</h2>
         <div class="faq">
           <details>
             <summary>¿Es gratis?</summary>
@@ -322,56 +167,27 @@
             <div class="faq__body"><p>Lo mínimo para que funcione: tu identificador de chat de Telegram, las alertas que configuras, el registro de avisos enviados (para no repetirlos) y las fechas en que creas alertas (para el límite mensual). No pedimos nombre, teléfono ni correo. Más detalles en la <a href="privacidad.html">política de privacidad</a>.</p></div>
           </details>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ===== CANAL ===== -->
-    <section class="section" aria-labelledby="canal-title" data-if="CANAL_USERNAME">
-      <div class="container">
-        <div class="channel">
-          <div>
-            <h2 id="canal-title">Síguenos también en el canal</h2>
-            <p>Cada mañana, todas las oposiciones nuevas del BOE agrupadas por categoría en <span data-config="CANAL_USERNAME">@oposicionesesp</span>.</p>
-          </div>
-          <a class="btn btn--outline-light" data-link="canal" href="https://t.me/oposicionesesp">
-            <svg aria-hidden="true"><use href="#i-mega"/></svg>
-            Ir al canal de Telegram
-          </a>
-        </div>
-      </div>
-    </section>
+      <section class="canal" aria-label="Canal de Telegram" data-if="CANAL_USERNAME">
+        <a class="tarjeta-enlace" data-link="canal" href="https://t.me/oposicionesesp">
+          <span><span class="tarjeta-enlace__titulo">Canal de Telegram <span data-config="CANAL_USERNAME">@oposicionesesp</span></span><span class="tarjeta-enlace__texto">Todas las oposiciones nuevas del BOE, cada mañana y agrupadas por categoría</span></span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="disclaimer" role="note">
-        <svg aria-hidden="true"><use href="#i-warn"/></svg>
-        <p><strong>OposicionesESP es un proyecto independiente, no está afiliado al BOE ni a ninguna administración pública.</strong> Comprueba siempre las bases oficiales antes de presentarte.</p>
-      </div>
-      <div class="footer__grid">
-        <a class="logo" href="./" aria-label="OposicionesESP, ir al inicio">
-          <img src="img/logo.svg" alt="" width="36" height="36">
-          <span>Oposiciones<b>ESP</b></span>
-        </a>
-        <ul class="footer__links">
-          <li><a href="/convocatorias/">Convocatorias</a></li>
-          <li><a href="privacidad.html">Privacidad</a></li>
-          <li><a href="aviso-legal.html">Aviso legal</a></li>
-          <li><a href="calculadora-plazos.html">Calculadora de plazos</a></li>
-          <li><a href="guia-titulacion.html">Guía de titulación</a></li>
-          <li data-if="CANAL_USERNAME"><a data-link="canal" href="https://t.me/oposicionesesp">Canal de Telegram</a></li>
-          <li data-if="EMAIL_CONTACTO">Contacto: <a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a></li>
-        </ul>
-      </div>
-      <p class="footer__bottom">© <span data-year>2026</span> OposicionesESP · Datos obtenidos de los datos abiertos del BOE.</p>
+      <p class="disclaimer">Proyecto independiente, sin relación con el BOE ni con ninguna administración. Comprueba siempre las bases oficiales antes de presentarte.</p>
+      <ul class="footer__links">
+        <li data-if="EMAIL_CONTACTO"><a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a></li>
+        <li data-if="CANAL_USERNAME"><a data-link="canal" href="https://t.me/oposicionesesp">Canal de Telegram</a></li>
+        <li><a href="privacidad.html">Privacidad</a></li>
+        <li><a href="aviso-legal.html">Aviso legal</a></li>
+      </ul>
     </div>
   </footer>
-
-  <div class="mobile-cta">
-    <a class="btn btn--primary btn--lg" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">
-      <svg aria-hidden="true"><use href="#i-send"/></svg>
-      Abrir en Telegram
-    </a>
-  </div>
 </body>
 </html>

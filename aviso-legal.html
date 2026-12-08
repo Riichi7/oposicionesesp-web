@@ -22,18 +22,18 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="OposicionesESP: logo de una campana dorada y el lema «Que no se te escape ninguna oposición»">
+  <meta property="og:image:alt" content="OposicionesESP: «Las oposiciones del BOE que encajan contigo, cada mañana en Telegram»">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Aviso legal · OposicionesESP">
   <meta name="twitter:description" content="Titular, condiciones de uso y limitación de responsabilidad del bot de Telegram OposicionesESP.">
   <meta name="twitter:image" content="https://oposicionesesp.es/img/og-image.png">
-  <meta name="twitter:image:alt" content="OposicionesESP: logo de una campana dorada y el lema «Que no se te escape ninguna oposición»">
+  <meta name="twitter:image:alt" content="OposicionesESP: «Las oposiciones del BOE que encajan contigo, cada mañana en Telegram»">
   <!-- SEO:fin -->
-  <meta name="theme-color" content="#0B2F6B">
+  <meta name="theme-color" content="#FFFFFF">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script src="config.js" defer></script>
   <!-- Estadísticas sin cookies (GoatCounter). En local no se cuenta nada. -->
@@ -45,23 +45,17 @@
 
   <header class="site-header">
     <div class="container">
-      <a class="logo" href="./" aria-label="OposicionesESP, ir al inicio">
-        <img src="img/logo.svg" alt="" width="36" height="36">
-        <span>Oposiciones<b>ESP</b></span>
-      </a>
+      <a class="logo" href="./" aria-label="OposicionesESP, ir al inicio"><span>OposicionesESP</span></a>
       <nav class="nav" id="menu" aria-label="Principal">
         <ul>
-          <li><a href="./#como-funciona">Cómo funciona</a></li>
           <li><a href="/convocatorias/">Convocatorias</a></li>
-          <li><a href="./#planes">Planes</a></li>
-          <li><a href="./#faq">Preguntas</a></li>
-          <li><a href="calculadora-plazos.html">Calculadora</a></li>
+          <li><a href="calculadora-plazos.html">Calculadora de plazos</a></li>
           <li><a href="guia-titulacion.html">Guía de titulación</a></li>
+          <li class="nav__cta"><a class="btn" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">Abrir en Telegram</a></li>
         </ul>
       </nav>
-      <a class="btn btn--primary header-cta" data-link="bot" href="https://t.me/OposicionesESPbot?start=web" aria-label="Abrir el bot en Telegram">Abrir<span class="hide-xs">&nbsp;en Telegram</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         <span class="nav-toggle__txt">Menú</span>
       </button>
     </div>
@@ -70,7 +64,7 @@
   <main id="contenido" class="legal">
     <div class="container">
       <h1>Aviso legal</h1>
-      <p class="updated">Última actualización: 22 de noviembre de 2026</p>
+      <p class="updated">Última actualización: 8 de diciembre de 2026</p>
 
       <h2>1. Titular</h2>
       <p>En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de los datos del titular de esta web y del bot de Telegram OposicionesESP:</p>
@@ -98,7 +92,7 @@
       </ul>
 
       <h2>4. Propiedad intelectual</h2>
-      <p>Los textos, el diseño y el logotipo de esta web pertenecen a su titular. La información de las convocatorias procede de los datos abiertos del BOE, reutilizados conforme a sus condiciones de reutilización, citando la fuente. La tipografía Inter se usa bajo licencia SIL Open Font License.</p>
+      <p>Los textos, el diseño y el logotipo de esta web pertenecen a su titular. La información de las convocatorias procede de los datos abiertos del BOE, reutilizados conforme a sus condiciones de reutilización, citando la fuente. Las tipografías Geist y Geist Mono se usan bajo licencia SIL Open Font License.</p>
 
       <h2>5. Enlaces externos</h2>
       <p>Esta web y el bot enlazan al BOE y a Telegram. No somos responsables del contenido ni de las políticas de esos sitios.</p>
@@ -113,21 +107,13 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="disclaimer" role="note">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.5 20h19L12 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4.5M12 17v.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <p><strong>OposicionesESP es un proyecto independiente, no está afiliado al BOE ni a ninguna administración pública.</strong> Comprueba siempre las bases oficiales antes de presentarte.</p>
-      </div>
+      <p class="disclaimer">Proyecto independiente, sin relación con el BOE ni con ninguna administración. Comprueba siempre las bases oficiales antes de presentarte.</p>
       <ul class="footer__links">
-        <li><a href="/convocatorias/">Convocatorias</a></li>
-        <li><a href="./">Inicio</a></li>
+        <li data-if="EMAIL_CONTACTO"><a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a></li>
+        <li data-if="CANAL_USERNAME"><a data-link="canal" href="https://t.me/oposicionesesp">Canal de Telegram</a></li>
         <li><a href="privacidad.html">Privacidad</a></li>
         <li><a href="aviso-legal.html" aria-current="page">Aviso legal</a></li>
-        <li><a href="calculadora-plazos.html">Calculadora de plazos</a></li>
-        <li><a href="guia-titulacion.html">Guía de titulación</a></li>
-        <li data-if="CANAL_USERNAME"><a data-link="canal" href="https://t.me/oposicionesesp">Canal de Telegram</a></li>
-        <li data-if="EMAIL_CONTACTO">Contacto: <a data-link="email" href="mailto:oposicionesesp0@gmail.com"><span data-config="EMAIL_CONTACTO">oposicionesesp0@gmail.com</span></a></li>
       </ul>
-      <p class="footer__bottom">© <span data-year>2026</span> OposicionesESP</p>
     </div>
   </footer>
 </body>

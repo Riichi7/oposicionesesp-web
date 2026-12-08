@@ -19,12 +19,13 @@ js/plazos.js        Lógica de la calculadora (navegador y Node)
 js/calculadora.js   Interfaz de la calculadora
 js/guia.js          Selector de la guía de titulación
 js/convocatorias.js Filtro por categoría de /convocatorias/
+js/inicio.js        Portada: «Actualizado hoy…», nº de convocatorias abiertas y pestañas de «Hoy en el BOE»
 convocatorias/      ← GENERADO POR EL BOT (web.py del bot): una página por convocatoria,
                       index.html y paginas.json (slugs y lastmod para el sitemap). No editar a mano.
 scripts/seo.py      Regenera title, description, canonical, Open Graph, Twitter, sitemap y robots
-scripts/generar_og_image.py  Genera img/og-image.png (1200×630) con Pillow y la fuente Inter
+scripts/generar_og_image.py  Genera img/og-image.png (1200×630) con Pillow y las fuentes Geist
 tests/              Tests de la calculadora (node --test tests/)
-fonts/              Tipografía Inter alojada localmente (+ licencia OFL)
+fonts/              Tipografías Geist y Geist Mono alojadas localmente (+ licencia OFL)
 img/                Logo, capturas, imagen Open Graph, icono de Apple
 favicon.svg / .ico  Favicon
 sitemap.xml         Mapa del sitio
@@ -73,16 +74,16 @@ El sitemap incluye también `/convocatorias/` y las páginas de convocatorias qu
 
 ### Páginas de convocatorias
 
-**«Últimas convocatorias» en el inicio:** en `index.html`, lo que hay entre
-`<!-- CONVOCATORIAS:inicio -->` y `<!-- CONVOCATORIAS:fin -->` (las 6 más recientes: título,
-organismo, plazas y plazo) lo reescribe el bot cada vez que genera las páginas. No lo edites a mano
-ni borres las marcas; el título de la sección y el botón «Ver todas las convocatorias» están fuera
-y sí se pueden cambiar. Si `index.html` tiene cambios sin commit, el bot actualiza el bloque en el
+**«Hoy en el BOE» en el inicio:** en `index.html`, lo que hay entre
+`<!-- CONVOCATORIAS:inicio -->` y `<!-- CONVOCATORIAS:fin -->` (pestañas por categoría, 6 filas con
+título, categoría y lugar, plazas y estado del plazo, y la nota «Actualizado con el BOE del…» con
+`data-fecha` y `data-abiertas`) lo reescribe el bot cada vez que genera las páginas. No lo edites a mano
+ni borres las marcas; el título de la sección y el enlace «Ver las N convocatorias abiertas» están fuera
+(`js/inicio.js` pone el número y la línea «Actualizado hoy…» a partir de esos atributos). Si `index.html` tiene cambios sin commit, el bot actualiza el bloque en el
 disco pero no lo sube (para no mezclar tus cambios con su commit).
 
-**Menú:** «Qué incluye» se quitó del menú para que cupiera «Convocatorias» en escritorio (la sección
-sigue en el inicio). El menú de escritorio mide ~1046 px de 1080 disponibles: si añades otro
-elemento, quita uno o el menú se saldrá de la cabecera.
+**Menú:** Convocatorias, Calculadora de plazos, Guía de titulación y el botón «Abrir en Telegram». En
+móvil (menos de 1024 px) se abre con el botón de menú.
 
 Las genera y sube el bot de Telegram cada mañana (commit «Convocatorias del BOE dd/mm/aaaa…»), con
 rutas absolutas (`/css/styles.css`), así que necesitan la web en la raíz del dominio. Su aspecto se
@@ -125,12 +126,6 @@ Tests (Node 18 o superior):
 node --test tests/
 ```
 
-### Capturas del bot
-
-Sustituye `img/captura1.png`, `img/captura2.png` e `img/captura3.png` por capturas reales
-(formato vertical, idealmente 600×1200 px o proporción 1:2). Si cambian de contenido, actualiza su texto
-`alt` en `index.html`.
-
 ### Fechas
 
 Actualiza «Última actualización» en `privacidad.html` y `aviso-legal.html` cuando cambies sus textos,
@@ -168,13 +163,14 @@ Activa *Enforce HTTPS*.
 ## Notas
 
 - **Privacidad de visitantes:** la web no usa cookies. El único recurso externo es GoatCounter (estadísticas
-  anónimas, explicado en `privacidad.html`). La fuente Inter está en `/fonts` (licencia SIL OFL, ver
+  anónimas, explicado en `privacidad.html`). Las fuentes Geist y Geist Mono están en `/fonts` (licencia SIL OFL, ver
   `fonts/OFL.txt`), así que no se envían datos a Google Fonts.
-- **Accesibilidad:** contraste AA (el dorado `#F2B705` solo se usa como fondo con texto oscuro `#1A202C`,
-  o sobre el azul marino), enlace «Saltar al contenido», foco visible (azul sobre fondos claros y dorado
-  sobre azul, contraste ≥ 3:1), menú accesible en móvil, `alt` en imágenes y respeto a `prefers-reduced-motion`.
-- **Imágenes:** las capturas se sirven en WebP (`<picture>`) con el PNG como respaldo. Si las cambias,
-  regenera el `.webp` (por ejemplo, con Pillow: `Image.open(png).save(webp, "WEBP", quality=82)`).
+- **Estilo:** variables en `:root` de `css/styles.css` (fondo blanco, superficie `#F6F7F9`, texto `#0E1116`,
+  principal `#0B2F6B`). El dorado `#F2B705` solo se usa en el punto del logo. Bordes finos, esquinas de 8-12 px,
+  sin sombras ni degradados. Etiquetas de estado: `etiqueta--abierto`, `etiqueta--pronto` y `etiqueta--neutro`
+  (`badge`, `badge--ok` y `badge--off` siguen funcionando para las páginas del bot).
+- **Accesibilidad:** contraste AA, enlace «Saltar al contenido», foco visible, menú accesible en móvil,
+  botones de 44 px como mínimo y respeto a `prefers-reduced-motion`.
 - **404:** calcula su ruta base automáticamente en `TU_USUARIO.github.io/REPO/` y en dominio propio.
   Si publicas en `TU_USUARIO.github.io` (repositorio de usuario, sin subcarpeta), cambia en `404.html`
   la condición para que la base sea siempre `/`.
