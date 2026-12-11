@@ -27,7 +27,7 @@
   --principal: #0B2F6B;
   --principal-hover: #071D44;
   --principal-suave: #EEF2F8;
-  --dorado: #F2B705;          /* solo el punto del logo */
+  --dorado: #F2B705;          /* color de marca (el logo ya lleva el suyo en línea) */
   --gris-pastilla: #F1F3F6;
 
   --abierto-fondo: #E7F5EC;  --abierto-texto: #11703D;
@@ -137,9 +137,7 @@ strong, b { font-weight: 600; }
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
   color: var(--texto); text-decoration: none; font-weight: 600; font-size: 17px; letter-spacing: -0.2px;
 }
-.logo::before {
-  content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--dorado);
-}
+.logo__marca { flex: none; display: block; width: 28px; height: 28px; }
 .logo:hover { color: var(--texto); }
 .logo img { display: none; } /* logo antiguo: las páginas del bot aún lo incluyen */
 .logo b { font-weight: inherit; color: inherit; }
@@ -182,7 +180,6 @@ strong, b { font-weight: 600; }
 @media (min-width: 1024px) {
   .site-header .container { min-height: 68px; }
   .logo { gap: 10px; font-size: 18px; }
-  .logo::before { width: 10px; height: 10px; }
   .nav, .nav.is-open { display: block; position: static; border: 0; background: none; }
   .nav ul, .nav.is-open ul { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding: 0; margin: 0; }
   .nav ul:has(> li:nth-child(5)) { gap: 8px 20px; } /* menú largo de las páginas del bot */

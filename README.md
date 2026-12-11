@@ -26,8 +26,9 @@ scripts/seo.py      Regenera title, description, canonical, Open Graph, Twitter,
 scripts/generar_og_image.py  Genera img/og-image.png (1200×630) con Pillow y las fuentes Geist
 tests/              Tests de la calculadora (node --test tests/)
 fonts/              Tipografías Geist y Geist Mono alojadas localmente (+ licencia OFL)
-img/                Logo, capturas, imagen Open Graph, icono de Apple
-favicon.svg / .ico  Favicon
+img/                Logo (logo.svg, logo-marca.svg, logo-horizontal.svg) y capturas
+favicon.svg / .ico  Favicon (más apple-touch-icon.png, icon-192.png e icon-512.png en la raíz)
+og-image.png        Imagen para compartir (1200×630), del paquete del logo
 sitemap.xml         Mapa del sitio
 robots.txt          Instrucciones para buscadores
 .nojekyll           Hace que GitHub Pages sirva los archivos tal cual
@@ -98,7 +99,8 @@ X o Google no ejecutan JavaScript al leerlas.
 
 ### Imagen para compartir
 
-`img/og-image.png` se genera con:
+La imagen actual (`og-image.png`, en la raíz) viene del paquete del logo nuevo.
+El generador antiguo escribe `img/og-image.png` con el diseño anterior:
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install pillow fonttools brotli

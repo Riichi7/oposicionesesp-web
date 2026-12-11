@@ -87,7 +87,7 @@ PAGINAS = {
     },
 }
 
-OG_IMAGEN = "img/og-image.png"
+OG_IMAGEN = "og-image.png"
 OG_IMAGEN_ALT = "OposicionesESP: «Las oposiciones del BOE que encajan contigo, cada mañana en Telegram»"
 
 INICIO = "<!-- SEO:inicio (generado por scripts/seo.py; no editar a mano) -->"
