@@ -76,18 +76,25 @@ window.OPOSICIONES_CONFIG = {
   }
 
   // Estadísticas (GoatCounter): cada clic en un enlace al bot cuenta como evento.
+  // Un enlace con data-evento="nombre" cuenta con ese nombre propio (y solo con ese).
   // En local (localhost, 127.0.0.1, file://) no se cuenta nada.
   var esLocal = location.protocol === "file:" ||
     /^(localhost|127\.\d+\.\d+\.\d+|\[::1\]|0\.0\.0\.0)$|\.local$/.test(location.hostname);
   document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest('a[data-link="bot"]');
+    var a = e.target.closest && e.target.closest('a[data-evento], a[data-link="bot"]');
     if (!a || esLocal) return;
     var gc = window.goatcounter;
     if (!gc || typeof gc.count !== "function") return;
+    var pagina = location.pathname.replace(/^.*\//, "") || "index.html";
+    var evento = a.getAttribute("data-evento");
+    if (evento) {
+      gc.count({ path: evento, title: "Clic en «" + a.textContent.trim() + "» desde " + pagina, event: true });
+      return;
+    }
     var origen = a.getAttribute("data-start") || "web";
     gc.count({
       path: origen === "web" ? "abrir-telegram" : "abrir-telegram-" + origen,
-      title: "Clic en el bot desde " + (location.pathname.replace(/^.*\//, "") || "index.html"),
+      title: "Clic en el bot desde " + pagina,
       event: true
     });
   });

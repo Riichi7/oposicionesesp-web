@@ -226,9 +226,17 @@ strong, b { font-weight: 600; }
 .intro__texto { flex: 999 1 520px; min-width: 0; }
 .intro h1 { margin: 14px 0 0; }
 .intro__lead { margin: 16px 0 0; font-size: 17px; line-height: 1.55; color: var(--texto-2); max-width: 560px; }
-.intro__acciones { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
+.intro__acciones { display: flex; flex-direction: column; gap: 14px; margin-top: 24px; }
+.intro__accion { display: flex; flex-direction: column; gap: 6px; }
+.intro__accion .btn { width: 100%; }
+.intro__nota { margin: 0; font-size: 13px; color: var(--texto-3); text-align: center; }
+.intro__web { margin: 16px 0 0; font-size: 14px; }
+.intro__web a { color: var(--texto-2); text-decoration: underline; text-decoration-color: var(--borde-control); }
+.intro__web a:hover { color: var(--texto); text-decoration-color: currentColor; }
 @media (min-width: 640px) {
-  .intro__acciones { flex-direction: row; flex-wrap: wrap; gap: 12px; }
+  .intro__acciones { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 12px; }
+  .intro__accion .btn { width: auto; }
+  .intro__nota { text-align: left; }
 }
 @media (min-width: 768px) {
   .intro { padding: 72px 0 64px; }

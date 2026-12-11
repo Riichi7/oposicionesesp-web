@@ -74,9 +74,16 @@
           <h1 id="intro-titulo">Las oposiciones del BOE que encajan contigo, cada mañana en Telegram.</h1>
           <p class="intro__lead">Indica categoría, provincia y titulación. Te avisamos solo de las plazas a las que puedes presentarte, con el plazo ya calculado.</p>
           <div class="intro__acciones">
-            <a class="btn btn--primary btn--lg" data-link="bot" href="https://t.me/OposicionesESPbot?start=web">Crear mi aviso gratis</a>
-            <a class="btn btn--secondary btn--lg" href="/convocatorias/?abiertas=1">Ver convocatorias abiertas</a>
+            <div class="intro__accion">
+              <a class="btn btn--primary btn--lg" data-link="bot" data-evento="bot-portada" href="https://t.me/OposicionesESPbot?start=web" aria-describedby="nota-bot">Crear mi aviso en Telegram</a>
+              <p class="intro__nota" id="nota-bot">Solo lo que encaja contigo</p>
+            </div>
+            <div class="intro__accion">
+              <a class="btn btn--secondary btn--lg" data-link="canal" data-evento="canal-portada" href="https://t.me/oposicionesesp" aria-describedby="nota-canal">Seguir el canal del día</a>
+              <p class="intro__nota" id="nota-canal">Todas las del día, sin configurar nada</p>
+            </div>
           </div>
+          <p class="intro__web"><a href="/convocatorias/">o consulta las convocatorias abiertas en la web →</a></p>
         </div>
 
         <figure class="aviso" aria-labelledby="aviso-pie">
