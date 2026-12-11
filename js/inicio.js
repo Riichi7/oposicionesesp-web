@@ -1,12 +1,15 @@
-/* Portada (index.html): línea «Actualizado hoy…», número de convocatorias abiertas
+/* Portada (index.html): línea «Actualizado…» (con la fecha del último BOE y el número
+   de convocatorias abiertas), enlace a las abiertas
    y pestañas de «Hoy en el BOE». Lee lo que escribe el bot entre las marcas
    CONVOCATORIAS de index.html; sin JavaScript se ve todo sin pestañas. */
 (function () {
   function iniciar() {
     var nota = document.querySelector(".conv-actualizado");
 
-    // «Actualizado hoy con el BOE» (o la fecha del último BOE si no es de hoy)
+    // «Actualizado hoy con el BOE» (o la fecha del último BOE si no es de hoy).
+    // Sin fecha se queda el texto fijo: «Actualizado de lunes a sábado con el BOE del día».
     var linea = document.getElementById("actualizado");
+    var contenedor = document.getElementById("actualizado-linea");
     if (linea && nota) {
       var iso = nota.getAttribute("data-fecha");
       if (!iso) { // formato antiguo: «Actualizado con el BOE del dd/mm/aaaa»
@@ -19,16 +22,22 @@
         var p = iso.split("-");
         if (iso === hoy) {
           linea.textContent = "Actualizado hoy con el BOE";
-          linea.classList.add("actualizado--hoy");
+          if (contenedor) contenedor.classList.add("actualizado--hoy");
         } else {
           linea.textContent = "Actualizado con el BOE del " + p[2] + "/" + p[1] + "/" + p[0];
         }
       }
     }
 
-    // «Ver las N convocatorias abiertas»
+    // «· N convocatorias abiertas» junto a la línea de arriba y «Ver las N convocatorias abiertas».
+    // Si el bot no da el número (data-abiertas), no se muestra nada.
     var enlace = document.getElementById("ver-abiertas");
+    var cifra = document.getElementById("abiertas-portada");
     var n = nota && parseInt(nota.getAttribute("data-abiertas"), 10);
+    if (cifra && n > 0) {
+      cifra.textContent = " · " + n.toLocaleString("es-ES") + (n === 1 ? " convocatoria abierta" : " convocatorias abiertas");
+      cifra.hidden = false;
+    }
     if (enlace && n > 0) {
       enlace.textContent = "Ver " + (n === 1 ? "la convocatoria abierta" : "las " + n.toLocaleString("es-ES") + " convocatorias abiertas");
     }

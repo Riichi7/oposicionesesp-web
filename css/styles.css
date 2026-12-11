@@ -259,6 +259,7 @@ strong, b { font-weight: 600; }
   background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio-lg); padding: 16px;
 }
 .aviso__pie { margin: 0 0 12px; font-size: 13px; color: var(--texto-3); }
+.aviso__ejemplo { margin-left: 6px; padding: 1px 8px; font-size: 12px; }
 .aviso__msg {
   background: var(--fondo); border: 1px solid var(--borde); border-radius: 10px; padding: 14px 16px;
 }
