@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://oposicionesesp.es/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -32,9 +32,15 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://oposicionesesp.es/convocatorias/profesorado-universitario-universidad-granada-boe-a-2027-28.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/escala-arquitecto-universitat-politecnica-boe-a-2026-27652.html</loc>
@@ -512,7 +518,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/profesorado-universitario-universidad-granada-boe-a-2026-27380.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -878,7 +884,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/bombero-especialista-servicio-incendios-1-mas-albacete-boe-a-2026-27080.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1976,7 +1982,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/auxiliar-proteccion-civil-1-mas-molina-segura-boe-a-2026-26439.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1994,7 +2000,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/bombero-alicante-boe-a-2026-26436.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2060,7 +2066,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/cabo-bomberos-cuenca-boe-a-2026-26395.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2078,7 +2084,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/agentes-policia-local-1-mas-peniscola-peniscola-boe-a-2026-26392.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2210,7 +2216,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-medio-gestion-economico-presupuestaria-castellon-boe-a-2026-26294.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2282,7 +2288,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/cabo-palencia-boe-a-2026-26207.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2402,7 +2408,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/bombero-motril-boe-a-2026-26136.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2414,7 +2420,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-superior-seguridad-emergencias-palmas-gran-canaria-boe-a-2026-26134.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2474,13 +2480,13 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/auxiliar-biblioteca-silleda-boe-a-2026-26067.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/auxiliar-biblioteca-inca-boe-a-2026-26066.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2533,18 +2539,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://oposicionesesp.es/convocatorias/peon-mantenimiento-oficios-multiples-san-nicolas-puerto-boe-a-2026-25960.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/director-biblioteca-municipal-alzira-boe-a-2026-25959.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://oposicionesesp.es/convocatorias/peon-1-mas-cuenca-boe-a-2026-25958.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -2570,12 +2564,6 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/ingeniero-tecnico-industrial-1-mas-granadilla-abona-boe-a-2026-25954.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/agente-policia-local-foios-boe-a-2026-25953.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2768,7 +2756,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/personal-bombero-conductor-cuenca-boe-a-2026-25858.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3253,18 +3241,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://oposicionesesp.es/convocatorias/oficial-laboratorio-dental-universidad-zaragoza-boe-a-2026-25530.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/escala-oficiales-laboratorio-talleres-universidad-zaragoza-boe-a-2026-25529.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://oposicionesesp.es/convocatorias/auxiliar-conservacion-mantenimiento-universidad-granada-boe-a-2026-25528.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -3297,12 +3273,6 @@
   <url>
     <loc>https://oposicionesesp.es/convocatorias/trabajador-social-alcudia-boe-a-2026-25522.html</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/tecnico-auxiliar-archivo-canet-mar-boe-a-2026-25521.html</loc>
-    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3356,7 +3326,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/sargento-bomberas-bilbao-boe-a-2026-25430.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3476,7 +3446,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-tecnica-superior-prevencion-riesgos-bizkaia-boe-a-2026-25323.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3577,26 +3547,20 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://oposicionesesp.es/convocatorias/profesor-titular-universidad-universidad-complutense-madrid-boe-a-2026-25271.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://oposicionesesp.es/convocatorias/concurso-acceso-plaza-universidad-autonoma-barcelona-boe-a-2026-25270.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/catedratico-universidad-universidad-autonoma-barcelona-boe-a-2026-25269.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-proteccion-civil-vic-boe-a-2026-25268.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3608,7 +3572,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-administracion-especial-letrado-gelida-boe-a-2026-25266.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3626,31 +3590,31 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/auxiliar-administrativo-va-tivenys-boe-a-2026-25262.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/agente-civico-responsable-zona-roja-gironella-boe-a-2026-25261.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/auxiliar-administrativo-moncofa-boe-a-2026-25260.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/encargado-electricista-ordizia-boe-a-2026-25258.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/arquitecto-tecnico-tecnico-jurista-servicios-sociales-lleida-boe-a-2026-25257.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3662,55 +3626,55 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/agente-primero-policia-municipal-onati-boe-a-2026-25255.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/convocatoria-castilla-leon-boe-a-2026-25246.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/categorias-tecnico-superior-tecnico-medio-sanitario-estatal-boe-a-2026-25213.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/categorias-enfermero-enfermero-especialista-estatal-boe-a-2026-25212.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/categorias-trabajador-social-titulado-administrativo-estatal-boe-a-2026-25211.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/grupo-auxiliar-funcion-administrativa-tecnico-estatal-boe-a-2026-25210.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/categorias-calefactor-carpintero-electricista-estatal-boe-a-2026-25209.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/categorias-tecnico-titulado-medio-informatica-estatal-boe-a-2026-25208.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/categorias-titulado-especialista-ciencias-salud-estatal-boe-a-2026-25207.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3722,7 +3686,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-administracion-especial-encargado-villaquilambre-boe-a-2026-25153.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3734,13 +3698,13 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/letrado-asesor-juridico-avila-boe-a-2026-25151.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-administracion-general-viso-alcor-boe-a-2026-25148.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3764,7 +3728,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/agente-policia-local-san-vicente-alcantara-boe-a-2026-25143.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3776,7 +3740,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/diplomado-universitario-enfermeria-due-inspector-alcobendas-boe-a-2026-25140.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3884,7 +3848,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/inspector-bombero-almeria-boe-a-2026-24966.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4045,12 +4009,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://oposicionesesp.es/convocatorias/auxiliar-administrativo-auxiliar-valle-gran-rey-boe-a-2026-24764.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://oposicionesesp.es/convocatorias/agente-innovacion-tecnologica-balanegra-boe-a-2026-24763.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -4093,55 +4051,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://oposicionesesp.es/convocatorias/delineante-sant-lluis-boe-a-2026-24755.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/tecnico-medio-santa-coloma-gramenet-boe-a-2026-24754.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/oficial-policia-local-puertollano-boe-a-2026-24753.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/tecnico-administrativo-deportes-torrevieja-boe-a-2026-24748.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/tecnico-medio-informatico-servicios-tecnologias-torrevieja-boe-a-2026-24747.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/administrativo-administracion-general-benicassim-benicasim-boe-a-2026-24745.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://oposicionesesp.es/convocatorias/auxiliar-administrativo-garriga-boe-a-2026-24743.html</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/trabajador-social-santa-cruz-palma-boe-a-2026-24742.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/encargado-centros-comarcales-guadalajara-boe-a-2026-24741.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4149,24 +4059,6 @@
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-medio-gestion-administrativo-1-villanueva-perales-boe-a-2026-24740.html</loc>
     <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/cuerpo-maestros-arsenales-armada-estatal-boe-a-2026-24733.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24732.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://oposicionesesp.es/convocatorias/cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24731.html</loc>
-    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4304,25 +4196,25 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tecnico-proteccion-civil-servicios-lleida-boe-a-2026-22948.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/administracion-general/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/biblioteca-archivo-cultura/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/bomberos/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4334,7 +4226,7 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/educacion/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4346,13 +4238,13 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/hacienda-aduanas/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/ingenieria-arquitectura/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4382,19 +4274,19 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/oficios-mantenimiento/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/policia-local/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/sanidad/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4406,13 +4298,13 @@
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/servicios-sociales/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oposicionesesp.es/convocatorias/tic/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

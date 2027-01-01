@@ -1,6 +1,10 @@
 {
- "indice_lastmod": "2026-12-31",
+ "indice_lastmod": "2027-01-01",
  "paginas": {
+  "BOE-A-2027-28": {
+   "slug": "profesorado-universitario-universidad-granada-boe-a-2027-28",
+   "lastmod": "2027-01-01"
+  },
   "BOE-A-2026-27652": {
    "slug": "escala-arquitecto-universitat-politecnica-boe-a-2026-27652",
    "lastmod": "2026-12-31"
@@ -334,7 +338,7 @@
   },
   "BOE-A-2026-27380": {
    "slug": "profesorado-universitario-universidad-granada-boe-a-2026-27380",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-27379": {
    "slug": "profesor-valenciano-l-eliana-boe-a-2026-27379",
@@ -583,7 +587,7 @@
   },
   "BOE-A-2026-27080": {
    "slug": "bombero-especialista-servicio-incendios-1-mas-albacete-boe-a-2026-27080",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-27079": {
    "slug": "administrativo-banyeres-penedes-boe-a-2026-27079",
@@ -1325,7 +1329,7 @@
   },
   "BOE-A-2026-26439": {
    "slug": "auxiliar-proteccion-civil-1-mas-molina-segura-boe-a-2026-26439",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26438": {
    "slug": "oficial-explotacion-obras-2-mas-palmas-boe-a-2026-26438",
@@ -1337,7 +1341,7 @@
   },
   "BOE-A-2026-26436": {
    "slug": "bombero-alicante-boe-a-2026-26436",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26431": {
    "slug": "tecnico-titulado-superior-informatica-instituciones-estatal-boe-a-2026-26431",
@@ -1381,7 +1385,7 @@
   },
   "BOE-A-2026-26395": {
    "slug": "cabo-bomberos-cuenca-boe-a-2026-26395",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26394": {
    "slug": "administrativo-valdepenas-boe-a-2026-26394",
@@ -1393,7 +1397,7 @@
   },
   "BOE-A-2026-26392": {
    "slug": "agentes-policia-local-1-mas-peniscola-peniscola-boe-a-2026-26392",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26391": {
    "slug": "cuidador-vila-joiosa-villajoyosa-boe-a-2026-26391",
@@ -1481,7 +1485,7 @@
   },
   "BOE-A-2026-26294": {
    "slug": "tecnico-medio-gestion-economico-presupuestaria-castellon-boe-a-2026-26294",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26293": {
    "slug": "arquitecto-tecnico-caudete-boe-a-2026-26293",
@@ -1529,7 +1533,7 @@
   },
   "BOE-A-2026-26207": {
    "slug": "cabo-palencia-boe-a-2026-26207",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26206": {
    "slug": "tecnico-accion-social-ciudadania-sabinanigo-boe-a-2026-26206",
@@ -1609,7 +1613,7 @@
   },
   "BOE-A-2026-26136": {
    "slug": "bombero-motril-boe-a-2026-26136",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26135": {
    "slug": "oficial-aguas-4-mas-motril-boe-a-2026-26135",
@@ -1617,7 +1621,7 @@
   },
   "BOE-A-2026-26134": {
    "slug": "tecnico-superior-seguridad-emergencias-palmas-gran-canaria-boe-a-2026-26134",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26133": {
    "slug": "tecnico-auxiliar-informatica-1-mas-molina-segura-boe-a-2026-26133",
@@ -1657,11 +1661,11 @@
   },
   "BOE-A-2026-26067": {
    "slug": "auxiliar-biblioteca-silleda-boe-a-2026-26067",
-   "lastmod": "2026-12-29"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26066": {
    "slug": "auxiliar-biblioteca-inca-boe-a-2026-26066",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-26065": {
    "slug": "conserje-edificios-miajadas-boe-a-2026-26065",
@@ -1697,11 +1701,13 @@
   },
   "BOE-A-2026-25960": {
    "slug": "peon-mantenimiento-oficios-multiples-san-nicolas-puerto-boe-a-2026-25960",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-25959": {
    "slug": "director-biblioteca-municipal-alzira-boe-a-2026-25959",
-   "lastmod": "2026-12-29"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-25958": {
    "slug": "peon-1-mas-cuenca-boe-a-2026-25958",
@@ -1725,7 +1731,8 @@
   },
   "BOE-A-2026-25953": {
    "slug": "agente-policia-local-foios-boe-a-2026-25953",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-25952": {
    "slug": "auxiliar-administrativo-puente-genil-boe-a-2026-25952",
@@ -1858,7 +1865,7 @@
   },
   "BOE-A-2026-25858": {
    "slug": "personal-bombero-conductor-cuenca-boe-a-2026-25858",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25857": {
    "slug": "psicologo-arjona-boe-a-2026-25857",
@@ -2227,11 +2234,13 @@
   },
   "BOE-A-2026-25530": {
    "slug": "oficial-laboratorio-dental-universidad-zaragoza-boe-a-2026-25530",
-   "lastmod": "2026-12-30"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-25529": {
    "slug": "escala-oficiales-laboratorio-talleres-universidad-zaragoza-boe-a-2026-25529",
-   "lastmod": "2026-12-30"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-25528": {
    "slug": "auxiliar-conservacion-mantenimiento-universidad-granada-boe-a-2026-25528",
@@ -2264,7 +2273,8 @@
   },
   "BOE-A-2026-25521": {
    "slug": "tecnico-auxiliar-archivo-canet-mar-boe-a-2026-25521",
-   "lastmod": "2026-12-29"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-25520": {
    "slug": "oficial-servicios-multiples-albanil-pedrajas-san-esteban-boe-a-2026-25520",
@@ -2305,7 +2315,7 @@
   },
   "BOE-A-2026-25430": {
    "slug": "sargento-bomberas-bilbao-boe-a-2026-25430",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25429": {
    "slug": "policia-local-bedmar-garciez-boe-a-2026-25429",
@@ -2410,7 +2420,7 @@
   },
   "BOE-A-2026-25323": {
    "slug": "tecnico-tecnica-superior-prevencion-riesgos-bizkaia-boe-a-2026-25323",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25322": {
    "slug": "arquitecto-municipal-santona-boe-a-2026-25322",
@@ -2488,19 +2498,20 @@
   },
   "BOE-A-2026-25271": {
    "slug": "profesor-titular-universidad-universidad-complutense-madrid-boe-a-2026-25271",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-25270": {
    "slug": "concurso-acceso-plaza-universidad-autonoma-barcelona-boe-a-2026-25270",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25269": {
    "slug": "catedratico-universidad-universidad-autonoma-barcelona-boe-a-2026-25269",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25268": {
    "slug": "tecnico-proteccion-civil-vic-boe-a-2026-25268",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25267": {
    "slug": "auxiliar-administrativo-higuera-sierra-boe-a-2026-25267",
@@ -2508,7 +2519,7 @@
   },
   "BOE-A-2026-25266": {
    "slug": "tecnico-administracion-especial-letrado-gelida-boe-a-2026-25266",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25265": {
    "slug": "oficial-policia-local-palencia-boe-a-2026-25265",
@@ -2525,15 +2536,15 @@
   },
   "BOE-A-2026-25262": {
    "slug": "auxiliar-administrativo-va-tivenys-boe-a-2026-25262",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25261": {
    "slug": "agente-civico-responsable-zona-roja-gironella-boe-a-2026-25261",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25260": {
    "slug": "auxiliar-administrativo-moncofa-boe-a-2026-25260",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25259": {
    "slug": "tecnico-medio-servicios-culturales-tecnico-auxiliar-valencia-boe-a-2026-25259",
@@ -2542,11 +2553,11 @@
   },
   "BOE-A-2026-25258": {
    "slug": "encargado-electricista-ordizia-boe-a-2026-25258",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25257": {
    "slug": "arquitecto-tecnico-tecnico-jurista-servicios-sociales-lleida-boe-a-2026-25257",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25256": {
    "slug": "ingeniero-tecnico-parques-jardines-miranda-ebro-boe-a-2026-25256",
@@ -2554,39 +2565,39 @@
   },
   "BOE-A-2026-25255": {
    "slug": "agente-primero-policia-municipal-onati-boe-a-2026-25255",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25246": {
    "slug": "convocatoria-castilla-leon-boe-a-2026-25246",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25213": {
    "slug": "categorias-tecnico-superior-tecnico-medio-sanitario-estatal-boe-a-2026-25213",
-   "lastmod": "2026-12-24"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25212": {
    "slug": "categorias-enfermero-enfermero-especialista-estatal-boe-a-2026-25212",
-   "lastmod": "2026-12-24"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25211": {
    "slug": "categorias-trabajador-social-titulado-administrativo-estatal-boe-a-2026-25211",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25210": {
    "slug": "grupo-auxiliar-funcion-administrativa-tecnico-estatal-boe-a-2026-25210",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25209": {
    "slug": "categorias-calefactor-carpintero-electricista-estatal-boe-a-2026-25209",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25208": {
    "slug": "categorias-tecnico-titulado-medio-informatica-estatal-boe-a-2026-25208",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25207": {
    "slug": "categorias-titulado-especialista-ciencias-salud-estatal-boe-a-2026-25207",
-   "lastmod": "2026-12-24"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25156": {
    "slug": "catedratico-universidad-universidad-leon-boe-a-2026-25156",
@@ -2604,7 +2615,7 @@
   },
   "BOE-A-2026-25153": {
    "slug": "tecnico-administracion-especial-encargado-villaquilambre-boe-a-2026-25153",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25152": {
    "slug": "auxiliar-archivo-palma-boe-a-2026-25152",
@@ -2612,7 +2623,7 @@
   },
   "BOE-A-2026-25151": {
    "slug": "letrado-asesor-juridico-avila-boe-a-2026-25151",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25150": {
    "slug": "tecnico-auxiliar-servicios-sociales-utiel-boe-a-2026-25150",
@@ -2626,7 +2637,7 @@
   },
   "BOE-A-2026-25148": {
    "slug": "tecnico-administracion-general-viso-alcor-boe-a-2026-25148",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25147": {
    "slug": "arquitecto-tecnico-oleiros-boe-a-2026-25147",
@@ -2647,7 +2658,7 @@
   },
   "BOE-A-2026-25143": {
    "slug": "agente-policia-local-san-vicente-alcantara-boe-a-2026-25143",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25142": {
    "slug": "tecnico-superior-mantenimiento-sagunt-sagunto-boe-a-2026-25142",
@@ -2660,7 +2671,7 @@
   },
   "BOE-A-2026-25140": {
    "slug": "diplomado-universitario-enfermeria-due-inspector-alcobendas-boe-a-2026-25140",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-25139": {
    "slug": "tecnico-medio-promocion-social-donostia-san-sebastian-boe-a-2026-25139",
@@ -2782,7 +2793,7 @@
   },
   "BOE-A-2026-24966": {
    "slug": "inspector-bombero-almeria-boe-a-2026-24966",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-24965": {
    "slug": "auxiliar-administrativo-torrelodones-boe-a-2026-24965",
@@ -2965,7 +2976,8 @@
   },
   "BOE-A-2026-24764": {
    "slug": "auxiliar-administrativo-auxiliar-valle-gran-rey-boe-a-2026-24764",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24763": {
    "slug": "agente-innovacion-tecnologica-balanegra-boe-a-2026-24763",
@@ -3002,15 +3014,18 @@
   },
   "BOE-A-2026-24755": {
    "slug": "delineante-sant-lluis-boe-a-2026-24755",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24754": {
    "slug": "tecnico-medio-santa-coloma-gramenet-boe-a-2026-24754",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24753": {
    "slug": "oficial-policia-local-puertollano-boe-a-2026-24753",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24750": {
    "slug": "auxiliar-tecnico-imagen-sonido-salamanca-boe-a-2026-24750",
@@ -3024,20 +3039,23 @@
   },
   "BOE-A-2026-24748": {
    "slug": "tecnico-administrativo-deportes-torrevieja-boe-a-2026-24748",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24747": {
    "slug": "tecnico-medio-informatico-servicios-tecnologias-torrevieja-boe-a-2026-24747",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24746": {
    "slug": "bomberos-granada-boe-a-2026-24746",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-01",
    "noindex": true
   },
   "BOE-A-2026-24745": {
    "slug": "administrativo-administracion-general-benicassim-benicasim-boe-a-2026-24745",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24744": {
    "slug": "tecnico-medio-informatica-canet-mar-boe-a-2026-24744",
@@ -3050,11 +3068,13 @@
   },
   "BOE-A-2026-24742": {
    "slug": "trabajador-social-santa-cruz-palma-boe-a-2026-24742",
-   "lastmod": "2026-12-30"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24741": {
    "slug": "encargado-centros-comarcales-guadalajara-boe-a-2026-24741",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24740": {
    "slug": "tecnico-medio-gestion-administrativo-1-villanueva-perales-boe-a-2026-24740",
@@ -3062,15 +3082,18 @@
   },
   "BOE-A-2026-24733": {
    "slug": "cuerpo-maestros-arsenales-armada-estatal-boe-a-2026-24733",
-   "lastmod": "2026-12-26"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24732": {
    "slug": "cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24732",
-   "lastmod": "2026-12-26"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24731": {
    "slug": "cuerpo-ingenieros-tecnicos-arsenales-armada-estatal-boe-a-2026-24731",
-   "lastmod": "2026-12-26"
+   "lastmod": "2027-01-01",
+   "noindex": true
   },
   "BOE-A-2026-24364": {
    "slug": "profesor-titular-universidad-universidad-publica-navarra-boe-a-2026-24364",
@@ -3812,7 +3835,7 @@
   },
   "BOE-A-2026-23807": {
    "slug": "sargento-bomberos-cuenca-boe-a-2026-23807",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-01",
    "noindex": true
   },
   "BOE-A-2026-23806": {
@@ -4437,7 +4460,7 @@
   },
   "BOE-A-2026-23443": {
    "slug": "oficial-proteccion-civil-coruna-boe-a-2026-23443",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-01",
    "noindex": true
   },
   "BOE-A-2026-23442": {
@@ -4472,7 +4495,7 @@
   },
   "BOE-A-2026-23436": {
    "slug": "cabos-extincion-incendios-melilla-boe-a-2026-23436",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-01",
    "noindex": true
   },
   "BOE-A-2026-23435": {
@@ -4512,7 +4535,7 @@
   },
   "BOE-A-2026-23428": {
    "slug": "cabo-bombero-oficial-bombero-1-mas-valencia-boe-a-2026-23428",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-01",
    "noindex": true
   },
   "BOE-A-2026-23427": {
@@ -4822,7 +4845,7 @@
   },
   "BOE-A-2026-22948": {
    "slug": "tecnico-proteccion-civil-servicios-lleida-boe-a-2026-22948",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-01"
   },
   "BOE-A-2026-22947": {
    "slug": "oficial-primera-albanil-oficial-primera-pintor-8-mas-ecija-boe-a-2026-22947",
@@ -4846,7 +4869,7 @@
   },
   "BOE-A-2026-22943": {
    "slug": "jefe-dotacion-servicio-prevencion-extincion-benalmadena-boe-a-2026-22943",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-01",
    "noindex": true
   },
   "BOE-A-2026-22942": {
@@ -4856,7 +4879,7 @@
   },
   "BOE-A-2026-22941": {
    "slug": "suboficial-coruna-boe-a-2026-22941",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-01",
    "noindex": true
   },
   "BOE-A-2026-22940": {
@@ -4886,7 +4909,7 @@
   },
   "BOE-A-2026-22935": {
    "slug": "inspector-subinspector-almeria-boe-a-2026-22935",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-01",
    "noindex": true
   },
   "BOE-A-2026-22934": {
@@ -4915,26 +4938,26 @@
    "noindex": true
   }
  },
- "inicio_lastmod": "2026-12-31",
+ "inicio_lastmod": "2027-01-01",
  "categorias": {
-  "tic": "2026-12-31",
-  "administracion-general": "2026-12-31",
-  "hacienda-aduanas": "2026-12-31",
+  "tic": "2027-01-01",
+  "administracion-general": "2027-01-01",
+  "hacienda-aduanas": "2027-01-01",
   "seguridad-social-sepe": "2026-12-31",
   "justicia": "2026-12-31",
   "instituciones-penitenciarias": "2026-12-31",
-  "policia-local": "2026-12-31",
+  "policia-local": "2027-01-01",
   "fuerzas-armadas": "2026-12-31",
-  "bomberos": "2026-12-31",
-  "sanidad": "2026-12-31",
-  "educacion": "2026-12-31",
+  "bomberos": "2027-01-01",
+  "sanidad": "2027-01-01",
+  "educacion": "2027-01-01",
   "investigacion": "2026-12-31",
   "medio-ambiente": "2026-12-31",
-  "ingenieria-arquitectura": "2026-12-31",
-  "servicios-sociales": "2026-12-31",
-  "biblioteca-archivo-cultura": "2026-12-31",
+  "ingenieria-arquitectura": "2027-01-01",
+  "servicios-sociales": "2027-01-01",
+  "biblioteca-archivo-cultura": "2027-01-01",
   "trafico-dgt": "2026-12-31",
-  "oficios-mantenimiento": "2026-12-31",
+  "oficios-mantenimiento": "2027-01-01",
   "diplomacia": "2026-12-31"
  }
 }
