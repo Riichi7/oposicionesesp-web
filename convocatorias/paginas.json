@@ -1,9 +1,21 @@
 {
- "indice_lastmod": "2027-01-01",
+ "indice_lastmod": "2027-01-02",
  "paginas": {
+  "BOE-A-2027-97": {
+   "slug": "cuerpo-subinspectores-laborales-escala-empleo-estatal-boe-a-2027-97",
+   "lastmod": "2027-01-02"
+  },
   "BOE-A-2027-28": {
    "slug": "profesorado-universitario-universidad-granada-boe-a-2027-28",
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
+  },
+  "BOE-A-2027-103": {
+   "slug": "escala-auxiliar-basica-apoyo-universidad-jaume-i-boe-a-2027-103",
+   "lastmod": "2027-01-02"
+  },
+  "BOE-A-2027-101": {
+   "slug": "profesorado-universitario-organizacion-universidad-burgos-boe-a-2027-101",
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27652": {
    "slug": "escala-arquitecto-universitat-politecnica-boe-a-2026-27652",
@@ -63,7 +75,7 @@
   },
   "BOE-A-2026-27637": {
    "slug": "cuerpo-subinspectores-laborales-escala-seguridad-estatal-boe-a-2026-27637",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27636": {
    "slug": "escala-superior-tecnicos-trafico-estatal-boe-a-2026-27636",
@@ -155,7 +167,7 @@
   },
   "BOE-A-2026-27569": {
    "slug": "cuerpo-superior-tecnicos-administracion-seguridad-estatal-boe-a-2026-27569",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27568": {
    "slug": "escala-tecnica-gestion-organismos-autonomos-estatal-boe-a-2026-27568",
@@ -334,15 +346,15 @@
   },
   "BOE-A-2026-27381": {
    "slug": "profesorado-universitario-farmacologia-2-universidad-almeria-boe-a-2026-27381",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27380": {
    "slug": "profesorado-universitario-universidad-granada-boe-a-2026-27380",
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27379": {
    "slug": "profesor-valenciano-l-eliana-boe-a-2026-27379",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27378": {
    "slug": "tecnico-medio-ambiente-cuevas-campo-boe-a-2026-27378",
@@ -378,7 +390,7 @@
   },
   "BOE-A-2026-27367": {
    "slug": "cuerpo-superior-letrados-administracion-seguridad-estatal-boe-a-2026-27367",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27366": {
    "slug": "cuerpo-superior-interventores-auditores-estatal-boe-a-2026-27366",
@@ -583,7 +595,7 @@
   },
   "BOE-A-2026-27081": {
    "slug": "auxiliar-escuela-infantil-4-mas-alcoi-alcoy-boe-a-2026-27081",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27080": {
    "slug": "bombero-especialista-servicio-incendios-1-mas-albacete-boe-a-2026-27080",
@@ -615,7 +627,7 @@
   },
   "BOE-A-2026-27073": {
    "slug": "monitores-escuela-infantil-pozo-alcon-boe-a-2026-27073",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27072": {
    "slug": "administrativo-prevencion-riesgos-laborales-baeza-boe-a-2026-27072",
@@ -643,7 +655,7 @@
   },
   "BOE-A-2026-27066": {
    "slug": "maestra-escuela-infantil-sahagun-boe-a-2026-27066",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-27065": {
    "slug": "oficial-mantenimiento-instalaciones-villafranca-barros-boe-a-2026-27065",
@@ -687,7 +699,7 @@
   },
   "BOE-A-2026-26981": {
    "slug": "profesor-titular-universidad-historia-universidad-oviedo-boe-a-2026-26981",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26980": {
    "slug": "catedratico-universidad-urologia-universidad-oviedo-servicio-boe-a-2026-26980",
@@ -699,19 +711,19 @@
   },
   "BOE-A-2026-26978": {
    "slug": "catedratico-universidad-universidad-murcia-boe-a-2026-26978",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26977": {
    "slug": "profesor-titular-universidad-universidad-murcia-boe-a-2026-26977",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26976": {
    "slug": "profesor-titular-universidad-universidad-castilla-mancha-boe-a-2026-26976",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26975": {
    "slug": "profesor-titular-universidad-universidad-castilla-mancha-boe-a-2026-26975",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26974": {
    "slug": "profesor-titular-universidad-universidad-castilla-mancha-boe-a-2026-26974",
@@ -739,7 +751,7 @@
   },
   "BOE-A-2026-26968": {
    "slug": "coordinador-escuelas-infantiles-1-mas-villarrobledo-boe-a-2026-26968",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26967": {
    "slug": "administrativo-teror-boe-a-2026-26967",
@@ -803,15 +815,15 @@
   },
   "BOE-A-2026-26852": {
    "slug": "profesor-titular-universidad-fisiologia-universidad-oviedo-boe-a-2026-26852",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26851": {
    "slug": "profesor-titular-universidad-fisiologia-universidad-oviedo-boe-a-2026-26851",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26850": {
    "slug": "catedratico-universidad-fisiologia-47-mas-universidad-oviedo-boe-a-2026-26850",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26849": {
    "slug": "catedratico-universidad-universidad-alcala-consejeria-boe-a-2026-26849",
@@ -907,7 +919,7 @@
   },
   "BOE-A-2026-26824": {
    "slug": "director-escuela-musica-agreda-boe-a-2026-26824",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26823": {
    "slug": "auxiliar-administrativo-1-mas-meira-boe-a-2026-26823",
@@ -935,11 +947,11 @@
   },
   "BOE-A-2026-26809": {
    "slug": "escala-medicos-inspectores-cuerpo-inspeccion-estatal-boe-a-2026-26809",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26807": {
    "slug": "cuerpo-catedraticos-ensenanza-secundaria-plazas-estatal-boe-a-2026-26807",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26804": {
    "slug": "proceso-selectivo-ingreso-sistema-general-acceso-estatal-boe-a-2026-26804",
@@ -947,15 +959,15 @@
   },
   "BOE-A-2026-26733": {
    "slug": "profesor-titular-universidad-historia-universidad-jaen-boe-a-2026-26733",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26730": {
    "slug": "profesor-titular-universidad-derecho-universidad-laguna-boe-a-2026-26730",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26729": {
    "slug": "profesor-titular-universidad-quimica-universidad-jaume-i-boe-a-2026-26729",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26728": {
    "slug": "oficial-policia-local-colmenarejo-boe-a-2026-26728",
@@ -1188,11 +1200,11 @@
   },
   "BOE-A-2026-26528": {
    "slug": "catedratico-universidad-fisioterapia-21-universidad-sevilla-boe-a-2026-26528",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26527": {
    "slug": "profesor-titular-universidad-derecho-universidad-sevilla-boe-a-2026-26527",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26526": {
    "slug": "director-espai-ermengol-seu-d-urgell-boe-a-2026-26526",
@@ -1244,7 +1256,7 @@
   },
   "BOE-A-2026-26512": {
    "slug": "se-publica-convocatoria-procedimiento-comunitat-valenciana-boe-a-2026-26512",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26509": {
    "slug": "escala-auxiliar-archivos-bibliotecas-museos-estatal-boe-a-2026-26509",
@@ -1353,7 +1365,7 @@
   },
   "BOE-A-2026-26403": {
    "slug": "profesor-titular-universidad-universidad-barcelona-hospital-boe-a-2026-26403",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26402": {
    "slug": "tecnico-administracion-especial-alora-boe-a-2026-26402",
@@ -1441,11 +1453,11 @@
   },
   "BOE-A-2026-26306": {
    "slug": "profesor-titular-universidad-universidad-politecnica-boe-a-2026-26306",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26305": {
    "slug": "profesor-titular-universidad-bioquimica-universidad-zaragoza-boe-a-2026-26305",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26304": {
    "slug": "profesor-titular-universidad-universidad-zaragoza-boe-a-2026-26304",
@@ -1513,23 +1525,23 @@
   },
   "BOE-A-2026-26213": {
    "slug": "profesor-titular-universidad-bioquimica-universidad-zaragoza-boe-a-2026-26213",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26212": {
    "slug": "catedratico-universidad-arquitectura-universidad-zaragoza-boe-a-2026-26212",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26211": {
    "slug": "catedratico-universidad-lenguajes-universidad-zaragoza-boe-a-2026-26211",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26210": {
    "slug": "profesor-titular-universidad-a0765-quimica-universidad-vigo-boe-a-2026-26210",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26209": {
    "slug": "profesor-titular-universidad-bioquimica-universidad-malaga-boe-a-2026-26209",
-   "lastmod": "2026-12-30"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-26207": {
    "slug": "cabo-palencia-boe-a-2026-26207",
@@ -1744,15 +1756,15 @@
   },
   "BOE-A-2026-25889": {
    "slug": "catedratico-universidad-universidad-barcelona-hospital-boe-a-2026-25889",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25888": {
    "slug": "profesor-titular-universidad-universidad-barcelona-hospital-boe-a-2026-25888",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25887": {
    "slug": "profesor-titular-universidad-universidad-barcelona-boe-a-2026-25887",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25885": {
    "slug": "inspector-policia-local-mogan-boe-a-2026-25885",
@@ -1829,11 +1841,11 @@
   },
   "BOE-A-2026-25867": {
    "slug": "educador-escuela-infantil-alcolea-boe-a-2026-25867",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25866": {
    "slug": "educador-infantil-san-fernando-henares-boe-a-2026-25866",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25865": {
    "slug": "trabajador-social-calella-boe-a-2026-25865",
@@ -1886,7 +1898,7 @@
   },
   "BOE-A-2026-25804": {
    "slug": "escala-basica-apoyo-docencia-universidad-granada-boe-a-2026-25804",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25803": {
    "slug": "personal-laboral-universidad-carlos-iii-madrid-boe-a-2026-25803",
@@ -1894,41 +1906,41 @@
   },
   "BOE-A-2026-25802": {
    "slug": "cuerpos-docentes-universitarios-universidad-rey-juan-carlos-boe-a-2026-25802",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25801": {
    "slug": "cuerpos-docentes-universitarios-universidad-rey-juan-carlos-boe-a-2026-25801",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25800": {
    "slug": "cuerpos-docentes-universitarios-universitat-valencia-boe-a-2026-25800",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25799": {
    "slug": "cuerpos-docentes-universitarios-universidad-huelva-boe-a-2026-25799",
-   "lastmod": "2026-12-30",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-25798": {
    "slug": "cuerpos-docentes-universitarios-universidad-huelva-boe-a-2026-25798",
-   "lastmod": "2026-12-30",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-25797": {
    "slug": "cuerpos-docentes-universitarios-universidad-autonoma-madrid-boe-a-2026-25797",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25796": {
    "slug": "cuerpos-docentes-universitarios-universidad-burgos-boe-a-2026-25796",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25795": {
    "slug": "cuerpos-docentes-universitarios-universidad-burgos-boe-a-2026-25795",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25794": {
    "slug": "concurso-acceso-plazas-vinculadas-universidad-cantabria-boe-a-2026-25794",
-   "lastmod": "2026-12-29"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25793": {
    "slug": "referente-convocatoria-proveer-varias-plazas-yaiza-boe-a-2026-25793",
@@ -2060,7 +2072,7 @@
   },
   "BOE-A-2026-25693": {
    "slug": "cuerpos-docentes-universitarios-universidad-salamanca-boe-a-2026-25693",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25691": {
    "slug": "personal-limpieza-edificios-locales-torres-albanchez-boe-a-2026-25691",
@@ -2168,7 +2180,7 @@
   },
   "BOE-A-2026-25609": {
    "slug": "profesor-euskaltegi-beasain-boe-a-2026-25609",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25608": {
    "slug": "tecnico-relaciones-laborales-arquitecto-palencia-boe-a-2026-25608",
@@ -2188,7 +2200,7 @@
   },
   "BOE-A-2026-25604": {
    "slug": "profesor-educacion-infantil-director-guarderia-palafrugell-boe-a-2026-25604",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25603": {
    "slug": "ingeniero-tecnico-medio-ambiente-oliva-boe-a-2026-25603",
@@ -2302,7 +2314,7 @@
   },
   "BOE-A-2026-25433": {
    "slug": "profesor-titular-universidad-universidad-extremadura-boe-a-2026-25433",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-25432": {
@@ -2360,7 +2372,7 @@
   },
   "BOE-A-2026-25419": {
    "slug": "profesor-escuelas-infantiles-cartagena-boe-a-2026-25419",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25418": {
    "slug": "administrativo-alcala-valle-boe-a-2026-25418",
@@ -2412,7 +2424,7 @@
   },
   "BOE-A-2026-25325": {
    "slug": "agentes-policia-local-sant-esteve-sesrovires-boe-a-2026-25325",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25324": {
    "slug": "auxiliar-servicios-llinars-valles-boe-a-2026-25324",
@@ -2478,7 +2490,7 @@
   },
   "BOE-A-2026-25309": {
    "slug": "tecnico-auxiliar-informatica-tarragona-boe-a-2026-25309",
-   "lastmod": "2026-12-31"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25308": {
    "slug": "administrativo-oficial-primera-mantenimiento-navalmoral-mata-boe-a-2026-25308",
@@ -2498,16 +2510,16 @@
   },
   "BOE-A-2026-25271": {
    "slug": "profesor-titular-universidad-universidad-complutense-madrid-boe-a-2026-25271",
-   "lastmod": "2027-01-01",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-25270": {
    "slug": "concurso-acceso-plaza-universidad-autonoma-barcelona-boe-a-2026-25270",
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25269": {
    "slug": "catedratico-universidad-universidad-autonoma-barcelona-boe-a-2026-25269",
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25268": {
    "slug": "tecnico-proteccion-civil-vic-boe-a-2026-25268",
@@ -2569,7 +2581,7 @@
   },
   "BOE-A-2026-25246": {
    "slug": "convocatoria-castilla-leon-boe-a-2026-25246",
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25213": {
    "slug": "categorias-tecnico-superior-tecnico-medio-sanitario-estatal-boe-a-2026-25213",
@@ -2601,16 +2613,16 @@
   },
   "BOE-A-2026-25156": {
    "slug": "catedratico-universidad-universidad-leon-boe-a-2026-25156",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-25155": {
    "slug": "profesor-titular-universidad-universidad-cadiz-boe-a-2026-25155",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-25154": {
    "slug": "catedratico-universidad-universidad-alcala-boe-a-2026-25154",
-   "lastmod": "2026-12-29",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-25153": {
@@ -2687,7 +2699,7 @@
   },
   "BOE-A-2026-25059": {
    "slug": "profesor-titular-universidad-universidad-alcala-boe-a-2026-25059",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-25057": {
@@ -2761,12 +2773,12 @@
   },
   "BOE-A-2026-24975": {
    "slug": "catedratico-universidad-universidad-girona-boe-a-2026-24975",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24974": {
    "slug": "profesor-titular-universidad-universidad-cantabria-boe-a-2026-24974",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24971": {
@@ -2856,17 +2868,17 @@
   },
   "BOE-A-2026-24881": {
    "slug": "catedratico-universidad-profesor-universidad-cantabria-boe-a-2026-24881",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24880": {
    "slug": "catedratico-universidad-universidad-cantabria-boe-a-2026-24880",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24879": {
    "slug": "cuerpos-docentes-universitarios-universidad-cantabria-boe-a-2026-24879",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24878": {
@@ -3097,7 +3109,7 @@
   },
   "BOE-A-2026-24364": {
    "slug": "profesor-titular-universidad-universidad-publica-navarra-boe-a-2026-24364",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-24363": {
    "slug": "concurso-acceso-plaza-universidad-complutense-madrid-boe-a-2026-24363",
@@ -3171,7 +3183,7 @@
   },
   "BOE-A-2026-24343": {
    "slug": "tecnico-medio-maestro-escuelas-infantiles-getafe-boe-a-2026-24343",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24342": {
@@ -3206,17 +3218,17 @@
   },
   "BOE-A-2026-24241": {
    "slug": "catedratico-universidad-universidad-almeria-boe-a-2026-24241",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24240": {
    "slug": "cuerpos-docentes-universitarios-universidad-malaga-boe-a-2026-24240",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24239": {
    "slug": "profesor-titular-universidad-universidad-alcala-boe-a-2026-24239",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24238": {
@@ -3251,7 +3263,7 @@
   },
   "BOE-A-2026-24232": {
    "slug": "educador-adultos-generalista-ejea-caballeros-boe-a-2026-24232",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24231": {
@@ -3331,7 +3343,7 @@
   },
   "BOE-A-2026-24175": {
    "slug": "profesor-titular-universidad-universidad-alcala-boe-a-2026-24175",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24174": {
@@ -3430,7 +3442,7 @@
   },
   "BOE-A-2026-24155": {
    "slug": "tecnico-superior-educacion-infantil-alicante-boe-a-2026-24155",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24154": {
@@ -3465,12 +3477,12 @@
   },
   "BOE-A-2026-24148": {
    "slug": "cuerpo-catedraticos-musica-artes-escenicas-madrid-boe-a-2026-24148",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24147": {
    "slug": "cuerpo-profesores-ensenanza-secundaria-cuerpo-cataluna-boe-a-2026-24147",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24137": {
@@ -3505,17 +3517,17 @@
   },
   "BOE-A-2026-24089": {
    "slug": "cuerpos-docentes-universitarios-universidad-malaga-boe-a-2026-24089",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24088": {
    "slug": "profesor-titular-universidad-universidad-malaga-boe-a-2026-24088",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24087": {
    "slug": "profesor-titular-universidad-universidad-malaga-boe-a-2026-24087",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24085": {
@@ -3564,7 +3576,7 @@
   },
   "BOE-A-2026-24076": {
    "slug": "agente-empleo-desarrollo-local-solana-barros-boe-a-2026-24076",
-   "lastmod": "2026-12-31",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-24075": {
@@ -3662,22 +3674,22 @@
   },
   "BOE-A-2026-23951": {
    "slug": "profesor-titular-universidad-universidad-almeria-boe-a-2026-23951",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23950": {
    "slug": "profesor-titular-universidad-universidad-alcala-boe-a-2026-23950",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23949": {
    "slug": "catedraticos-universidad-universidad-murcia-boe-a-2026-23949",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23948": {
    "slug": "cuerpos-docentes-universitarios-universidad-murcia-boe-a-2026-23948",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23947": {
@@ -3727,17 +3739,17 @@
   },
   "BOE-A-2026-23870": {
    "slug": "profesorado-titular-universidad-pais-vasco-euskal-boe-a-2026-23870",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23869": {
    "slug": "catedratico-universidad-universidad-coruna-boe-a-2026-23869",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23868": {
    "slug": "cuerpos-docentes-universitarios-universidad-coruna-boe-a-2026-23868",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23866": {
@@ -3830,7 +3842,7 @@
   },
   "BOE-A-2026-23808": {
    "slug": "cuerpos-docentes-universitarios-universidad-alcala-boe-a-2026-23808",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23807": {
@@ -4029,7 +4041,7 @@
   },
   "BOE-A-2026-23649": {
    "slug": "profesor-titular-universidad-universidad-granada-boe-a-2026-23649",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23648": {
@@ -4097,7 +4109,7 @@
   },
   "BOE-A-2026-23633": {
    "slug": "profesor-ingles-escuela-permanente-adultos-meliana-boe-a-2026-23633",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23632": {
@@ -4152,17 +4164,17 @@
   },
   "BOE-A-2026-23586": {
    "slug": "personal-laboral-grupo-iii-universidad-nacional-educacion-boe-a-2026-23586",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23582": {
    "slug": "subgrupo-a1-universitat-valencia-boe-a-2026-23582",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23581": {
    "slug": "catedraticos-universidad-universidad-jaen-boe-a-2026-23581",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23580": {
@@ -4177,7 +4189,7 @@
   },
   "BOE-A-2026-23577": {
    "slug": "cuerpos-docentes-universidad-autonoma-barcelona-boe-a-2026-23577",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23574": {
@@ -4314,29 +4326,29 @@
   },
   "BOE-A-2026-23475": {
    "slug": "catedratico-universidad-universidad-salamanca-boe-a-2026-23475",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23474": {
    "slug": "cuerpos-docentes-universitarios-universidad-leon-boe-a-2026-23474",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-23473": {
    "slug": "profesor-titular-universidad-universidad-illes-balears-boe-a-2026-23473",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-23472": {
    "slug": "catedratico-universidad-universidad-illes-balears-boe-a-2026-23472",
-   "lastmod": "2026-12-28"
+   "lastmod": "2027-01-02"
   },
   "BOE-A-2026-23471": {
    "slug": "cuerpos-docentes-universitarios-universidad-alicante-boe-a-2026-23471",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23470": {
    "slug": "cuerpos-docentes-universitarios-universidad-coruna-boe-a-2026-23470",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23467": {
@@ -4580,7 +4592,7 @@
   },
   "BOE-A-2026-23312": {
    "slug": "profesor-titular-universidad-universidad-coruna-boe-a-2026-23312",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23310": {
@@ -4697,7 +4709,7 @@
   },
   "BOE-A-2026-23060": {
    "slug": "catedratico-universidad-universidad-extremadura-boe-a-2026-23060",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-23058": {
@@ -4825,7 +4837,7 @@
   },
   "BOE-A-2026-22952": {
    "slug": "cuerpos-docentes-universitarios-universidad-murcia-boe-a-2026-22952",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-22951": {
@@ -4835,7 +4847,7 @@
   },
   "BOE-A-2026-22950": {
    "slug": "operario-comedor-escuela-infantil-municipal-celra-boe-a-2026-22950",
-   "lastmod": "2026-12-28",
+   "lastmod": "2027-01-02",
    "noindex": true
   },
   "BOE-A-2026-22949": {
@@ -4938,19 +4950,19 @@
    "noindex": true
   }
  },
- "inicio_lastmod": "2027-01-01",
+ "inicio_lastmod": "2027-01-02",
  "categorias": {
   "tic": "2027-01-01",
-  "administracion-general": "2027-01-01",
+  "administracion-general": "2027-01-02",
   "hacienda-aduanas": "2027-01-01",
-  "seguridad-social-sepe": "2026-12-31",
+  "seguridad-social-sepe": "2027-01-02",
   "justicia": "2026-12-31",
   "instituciones-penitenciarias": "2026-12-31",
   "policia-local": "2027-01-01",
   "fuerzas-armadas": "2026-12-31",
   "bomberos": "2027-01-01",
   "sanidad": "2027-01-01",
-  "educacion": "2027-01-01",
+  "educacion": "2027-01-02",
   "investigacion": "2026-12-31",
   "medio-ambiente": "2026-12-31",
   "ingenieria-arquitectura": "2027-01-01",
